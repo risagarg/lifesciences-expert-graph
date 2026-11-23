@@ -6,6 +6,9 @@ affiliations:
 - text: Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives
   as_of: '2013'
   source: clinicaltrials
+- text: Paris IBD Center
+  as_of: '2024'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02856763
@@ -54,3 +57,4 @@ records:
 - ClinicalTrials.gov [NCT06274294](https://clinicaltrials.gov/study/NCT06274294) — PRINCIPAL_INVESTIGATOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 ### Affiliations
 - Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives (2013)
+- Paris IBD Center (2024)

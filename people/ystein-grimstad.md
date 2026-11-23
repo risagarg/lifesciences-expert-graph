@@ -6,6 +6,9 @@ affiliations:
 - text: Consultant NEHR-HUD/Postdoc
   as_of: '2017'
   source: clinicaltrials
+- text: University Hospital of North Norway
+  as_of: '2021'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03103074
@@ -33,3 +36,4 @@ records:
 - ClinicalTrials.gov [NCT04756336](https://clinicaltrials.gov/study/NCT04756336) — PRINCIPAL_INVESTIGATOR · [Hidradenitis suppurativa](../tree/therapeutic-areas/immunology/dermatology/hidradenitis-suppurativa.md)
 ### Affiliations
 - Consultant NEHR-HUD/Postdoc (2017)
+- University Hospital of North Norway (2021)

@@ -6,6 +6,9 @@ affiliations:
 - text: Department of Gastroenterology, Herlev Hospital
   as_of: '2013'
   source: clinicaltrials
+- text: North Zealand University Hospital
+  as_of: '2019'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01860651
@@ -54,3 +57,4 @@ records:
 - ClinicalTrials.gov [NCT01468090](https://clinicaltrials.gov/study/NCT01468090) — STUDY_CHAIR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - Department of Gastroenterology, Herlev Hospital (2013)
+- North Zealand University Hospital (2019)

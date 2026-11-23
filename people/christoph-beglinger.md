@@ -6,6 +6,9 @@ affiliations:
 - text: University Hospital, Basel, Switzerland
   as_of: '2014'
   source: clinicaltrials
+- text: St. Claraspital klinische Forschungsabteilung
+  as_of: '2017'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02563847
@@ -138,3 +141,4 @@ records:
 - ClinicalTrials.gov [NCT01875575](https://clinicaltrials.gov/study/NCT01875575) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - University Hospital, Basel, Switzerland (2014)
+- St. Claraspital klinische Forschungsabteilung (2017)

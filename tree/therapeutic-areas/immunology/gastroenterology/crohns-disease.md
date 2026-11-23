@@ -12,9 +12,19 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Digestive Disease Week (DDW) 2025](../../../evidence/conferences/ddw-2025.md)
 - ← covers · [ECCO Congress 2026](../../../evidence/conferences/ecco-2026.md)
-### Experts on Crohn's disease (47)
+### Experts on Crohn's disease (50)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
+- **[Siew Chien Ng](../../../../people/siew-chien-ng.md)** (13 sources · last seen 2022 · auto, not reviewed)
+  - ClinicalTrials.gov NCT05112497 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02135289 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02131168 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04748627 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03462875 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02128503 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03994224 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05598489 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05611866 · PRINCIPAL_INVESTIGATOR
 - **[Silvio Danese](../../../../people/silvio-danese.md)** (10 sources · last seen 2026)
   - first author, GALAXI 2 & 3, extraintestinal manifestations in Crohn's · ECCO Congress 2026
   - PubMed crohns-disease:name:danese|silvio · 62 papers
@@ -29,16 +39,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04791878 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04519684 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04578392 · PRINCIPAL_INVESTIGATOR
-- **[Siew Chien Ng](../../../../people/siew-chien-ng.md)** (9 sources · last seen 2022 · auto, not reviewed)
-  - ClinicalTrials.gov NCT05112497 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02135289 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02131168 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT04748627 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT03462875 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02128503 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT03994224 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT05598489 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT05611866 · PRINCIPAL_INVESTIGATOR
 - **[Geert R. D'Haens](../../../../people/geert-r-dhaens.md)** (9 sources · last seen 2026)
   - first author, GALAXI 2, GALAXI 3 and GRAVITI, guselkumab in Crohn's through week 96 · ECCO Congress 2026
   - ClinicalTrials.gov NCT01442025 · STUDY_DIRECTOR
@@ -90,6 +90,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01676324 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01635543 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02193750 · PRINCIPAL_INVESTIGATOR
+- **[Bruce E. Sands](../../../../people/bruce-e-sands.md)** (7 sources · last seen 2026 · industry-paid $138,187 (2025))
+  - first author, integrated 1-year safety of guselkumab in Crohn's and UC · Digestive Disease Week (DDW) 2025
+  - PubMed crohns-disease:name:sands|bruce e · 39 papers
 - **[Brian G Feagan](../../../../people/brian-g-feagan.md)** (7 sources · last seen 2026 · auto, not reviewed)
   - PubMed crohns-disease:name:feagan|brian g · 35 papers
 - **[David T. Rubin](../../../../people/david-t-rubin.md)** (7 sources · last seen 2026 · industry-paid $299,672 (2025))
@@ -145,16 +148,31 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01233310 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02742714 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03555058 · PRINCIPAL_INVESTIGATOR
+- **[Anthony BUISSON](../../../../people/anthony-buisson.md)** (4 sources · last seen 2026 · auto, not reviewed)
+  - ClinicalTrials.gov NCT07471438 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07564609 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03404557 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07292012 · PRINCIPAL_INVESTIGATOR
 - **[Emily Wright](../../../../people/emily-wright.md)** (4 sources · last seen 2018 · auto, not reviewed)
   - ClinicalTrials.gov NCT03222011 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03218202 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03477032 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03220841 · PRINCIPAL_INVESTIGATOR
+- **[Guillermo Tearney](../../../../people/guillermo-tearney.md)** (4 sources · last seen 2026 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04565821 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07352995 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07219537 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07033208 · PRINCIPAL_INVESTIGATOR
 - **[Jonathan Dillman](../../../../people/jonathan-dillman.md)** (4 sources · last seen 2024 · auto, not reviewed)
   - ClinicalTrials.gov NCT03492944 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01593462 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04088773 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06533228 · PRINCIPAL_INVESTIGATOR
+- **[Lee Denson](../../../../people/lee-denson.md)** (4 sources · last seen 2023 · auto, not reviewed)
+  - ClinicalTrials.gov NCT00109473 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01536509 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT05781152 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01966744 · STUDY_CHAIR
 - **[Michael Kamm](../../../../people/michael-kamm.md)** (4 sources · last seen 2018 · auto, not reviewed)
   - ClinicalTrials.gov NCT03222011 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03218202 · PRINCIPAL_INVESTIGATOR
@@ -162,9 +180,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT03220841 · PRINCIPAL_INVESTIGATOR
 - **[Laurent Peyrin-Biroulet](../../../../people/laurent-peyrin-biroulet.md)** (4 sources · last seen 2026)
   - PubMed crohns-disease:name:peyrin-biroulet|laurent · 69 papers
-- **[Bruce E. Sands](../../../../people/bruce-e-sands.md)** (3 sources · last seen 2026 · industry-paid $138,187 (2025))
-  - first author, integrated 1-year safety of guselkumab in Crohn's and UC · Digestive Disease Week (DDW) 2025
-  - PubMed crohns-disease:name:sands|bruce e · 39 papers
 - **[Remo Panaccione](../../../../people/remo-panaccione.md)** (3 sources · last seen 2026)
   - first author, GALAXI 2 & 3 long-term extension, guselkumab dose adjustment in Crohn's · ECCO Congress 2026
   - PubMed crohns-disease:name:panaccione|remo · 36 papers

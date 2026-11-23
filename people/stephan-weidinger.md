@@ -9,6 +9,9 @@ affiliations:
 - text: Department of Dermatology and Allergy, University Hospital Schleswig-Holstein, Campus Kiel, Germany.
   as_of: '2026'
   source: pubmed
+- text: University Hospital Schleswig-Holstein, 24105 Kiel, Germany
+  as_of: '2018'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT05140239
@@ -72,3 +75,4 @@ records:
 ### Affiliations
 - UKSH Kiel, University of Kiel (2022)
 - Department of Dermatology and Allergy, University Hospital Schleswig-Holstein, Campus Kiel, Germany. (2026)
+- University Hospital Schleswig-Holstein, 24105 Kiel, Germany (2018)

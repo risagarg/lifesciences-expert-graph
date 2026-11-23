@@ -18,7 +18,7 @@ summary: Chronic weight management in adults with obesity, or overweight with a 
 - ← in development for · [Retatrutide](mechanisms/incretin-and-amylin/retatrutide.md)
 - ← indicated for · [Semaglutide](mechanisms/incretin-and-amylin/semaglutide.md)
 - ← indicated for · [Tirzepatide](mechanisms/incretin-and-amylin/tirzepatide.md)
-### Experts on Obesity (48)
+### Experts on Obesity (50)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Samuel Klein](../../../people/samuel-klein.md)** (28 sources · last seen 2025 · auto, not reviewed)
@@ -341,6 +341,17 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT06335771 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00805207 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT07083557 · PRINCIPAL_INVESTIGATOR
+- **[Filip K Knop](../../../people/filip-k-knop.md)** (10 sources · last seen 2024 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04315350 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06254365 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04897984 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05788601 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00625040 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT04621409 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03389269 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02360878 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04043585 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT04613700 · PRINCIPAL_INVESTIGATOR
 - **[Steven R Smith](../../../people/steven-r-smith.md)** (10 sources · last seen 2017 · auto, not reviewed · industry-paid $1,032 (2025))
   - ClinicalTrials.gov NCT00565149 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02211651 · PRINCIPAL_INVESTIGATOR
@@ -352,6 +363,17 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT00704197 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00453557 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02728635 · PRINCIPAL_INVESTIGATOR
+- **[Thomas Wolever](../../../people/thomas-wolever.md)** (10 sources · last seen 2020 · auto, not reviewed)
+  - ClinicalTrials.gov NCT00707460 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT00247455 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03660748 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02979717 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04507971 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01358318 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02795559 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02562014 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01731197 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00374218 · PRINCIPAL_INVESTIGATOR
 - **[Deborah Horn](../../../people/deborah-horn.md)** (2 sources · last seen 2026)
   - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
   - poster presenter, SURMOUNT-5 post hoc, weight reduction and weight cycling · ObesityWeek 2025

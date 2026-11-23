@@ -6,6 +6,9 @@ affiliations:
 - text: Peking university peoples hospital
   as_of: '2022'
   source: clinicaltrials
+- text: Peking University People's Hospital
+  as_of: '2015'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT05605665
@@ -96,3 +99,4 @@ records:
 - ClinicalTrials.gov [NCT02370550](https://clinicaltrials.gov/study/NCT02370550) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Peking university peoples hospital (2022)
+- Peking University People's Hospital (2015)

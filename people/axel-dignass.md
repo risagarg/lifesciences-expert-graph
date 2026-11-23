@@ -15,6 +15,9 @@ affiliations:
 - text: Department of Medicine I, Goethe University, Agaplesion Markus Hospital, Frankfurt, Germany.
   as_of: '2026'
   source: pubmed
+- text: Agaplesion Markus Krankenhaus
+  as_of: '2014'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02142725
@@ -67,3 +70,4 @@ records:
 ### Affiliations
 - Agaplesion Markus-Krankenhaus, 1st Dept. of Medicine (2014)
 - Department of Medicine I, Goethe University, Agaplesion Markus Hospital, Frankfurt, Germany. (2026)
+- Agaplesion Markus Krankenhaus (2014)

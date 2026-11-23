@@ -6,6 +6,9 @@ affiliations:
 - text: Henry Ford Hospital
   as_of: '2019'
   source: clinicaltrials
+- text: Henry Ford Health System
+  as_of: '2010'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT05927948
@@ -79,3 +82,4 @@ payments:
 - **Industry payments 2025:** $150,010 from 11 companies. Top: PFIZER INC. $50,553 (Consulting Fee, Travel and Lodging); UCB, Inc. $32,917 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Consulting Fee); ABBVIE INC. $28,463 (Consulting Fee, Food and Beverage). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Henry Ford Hospital (2019)
+- Henry Ford Health System (2010)

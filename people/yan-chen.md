@@ -6,6 +6,9 @@ affiliations:
 - text: Center of IBD, the Second Affiliated Hospital, Zhejiang University School of Medicine
   as_of: '2024'
   source: clinicaltrials
+- text: 2ndAffiliated Hospital, School of Medicine, Zhejiang University, China
+  as_of: '2021'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT05387031
@@ -61,3 +64,4 @@ records:
 - ClinicalTrials.gov [NCT05705856](https://clinicaltrials.gov/study/NCT05705856) — PRINCIPAL_INVESTIGATOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 ### Affiliations
 - Center of IBD, the Second Affiliated Hospital, Zhejiang University School of Medicine (2024)
+- 2ndAffiliated Hospital, School of Medicine, Zhejiang University, China (2021)

@@ -13,6 +13,9 @@ affiliations:
 - text: Dr. Henry D. Janowitz Division of Gastroenterology, Icahn School of Medicine at Mount Sinai, New York, New York.
   as_of: '2026'
   source: pubmed
+- text: Mount Sinai Health System Digestive Disease Institute, New York USA
+  as_of: '2022'
+  source: clinicaltrials
 records:
 - source: pubmed
   id: crohns-disease:name:sands|bruce e
@@ -26,6 +29,30 @@ records:
   papers: 32
   pmids: 42462750 41871904 41739324 41242336 41206929 41063393 40973472 40889900 40769468 40692351 40668079 40618942 40591171 40417999 40382782 39793589 39706209 39681225 39403018 39368474
   year: '2026'
+- source: clinicaltrials
+  id: NCT05507203
+  role: PRINCIPAL_INVESTIGATOR
+  covers: therapeutic-areas/immunology/gastroenterology/ulcerative-colitis
+  year: '2022'
+  url: https://clinicaltrials.gov/study/NCT05507203
+- source: clinicaltrials
+  id: NCT05507216
+  role: PRINCIPAL_INVESTIGATOR
+  covers: therapeutic-areas/immunology/gastroenterology/ulcerative-colitis
+  year: '2023'
+  url: https://clinicaltrials.gov/study/NCT05507216
+- source: clinicaltrials
+  id: NCT02054533
+  role: PRINCIPAL_INVESTIGATOR
+  covers: therapeutic-areas/immunology/gastroenterology/ulcerative-colitis
+  year: '2014'
+  url: https://clinicaltrials.gov/study/NCT02054533
+- source: clinicaltrials
+  id: NCT05535946
+  role: PRINCIPAL_INVESTIGATOR
+  covers: therapeutic-areas/immunology/gastroenterology/ulcerative-colitis
+  year: '2023'
+  url: https://clinicaltrials.gov/study/NCT05535946
 npi: '1093706665'
 npi_record:
   credential: MD
@@ -73,18 +100,23 @@ payments:
 
 **Path:** [All experts](../EXPERTS.md) / Bruce E. Sands
 
-**3 sources · last seen 2026 · industry-paid $138,187 (2025)**
+**7 sources · last seen 2026 · industry-paid $138,187 (2025)**
 ### Expertise
+- [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md) (6)
 - [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md) (2)
-- [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md) (2)
 - [Guselkumab](../tree/therapeutic-areas/immunology/mechanisms/il-23-pathway/guselkumab.md) (1)
 ### Evidence
 - [Digestive Disease Week (DDW) 2025](../tree/evidence/conferences/ddw-2025.md) — first author, integrated 1-year safety of guselkumab in Crohn's and UC
-### Data records (2)
+### Data records (6)
 - PubMed crohns-disease:name:sands|bruce e — 39 papers · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 - PubMed ulcerative-colitis:name:sands|bruce e — 32 papers · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
+- ClinicalTrials.gov [NCT05507203](https://clinicaltrials.gov/study/NCT05507203) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
+- ClinicalTrials.gov [NCT05507216](https://clinicaltrials.gov/study/NCT05507216) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
+- ClinicalTrials.gov [NCT02054533](https://clinicaltrials.gov/study/NCT02054533) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
+- ClinicalTrials.gov [NCT05535946](https://clinicaltrials.gov/study/NCT05535946) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Practice and industry ties
 - **NPI 1093706665** (MD, Internal Medicine, Gastroenterology, New York, NY). [NPI Registry](https://npiregistry.cms.hhs.gov/provider-view/1093706665), checked 2026-11-16
 - **Industry payments 2025:** $138,187 from 15 companies. Top: ABBVIE INC. $30,150 (Consulting Fee, Travel and Lodging); Eli Lilly and Company $28,033 (Consulting Fee, Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program); PFIZER INC. $19,806 (Consulting Fee, Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Dr. Henry D. Janowitz Division of Gastroenterology, Icahn School of Medicine at Mount Sinai, New York, New York. (2026)
+- Mount Sinai Health System Digestive Disease Institute, New York USA (2022)

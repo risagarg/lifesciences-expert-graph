@@ -6,6 +6,9 @@ affiliations:
 - text: COPSAC / University of Copenhagen
   as_of: '2008'
   source: clinicaltrials
+- text: Copenhagen Studies on Asthma in Childhood
+  as_of: '2009'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00798226
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT06560255](https://clinicaltrials.gov/study/NCT06560255) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 ### Affiliations
 - COPSAC / University of Copenhagen (2008)
+- Copenhagen Studies on Asthma in Childhood (2009)

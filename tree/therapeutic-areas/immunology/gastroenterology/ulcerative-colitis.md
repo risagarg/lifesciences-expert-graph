@@ -12,9 +12,14 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Digestive Disease Week (DDW) 2025](../../../evidence/conferences/ddw-2025.md)
 - ← covers · [ECCO Congress 2026](../../../evidence/conferences/ecco-2026.md)
-### Experts on Ulcerative colitis (43)
+### Experts on Ulcerative colitis (48)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
+- **[Siew Chien Ng](../../../../people/siew-chien-ng.md)** (13 sources · last seen 2022 · auto, not reviewed)
+  - ClinicalTrials.gov NCT02537210 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02469103 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04014413 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03122613 · PRINCIPAL_INVESTIGATOR
 - **[Silvio Danese](../../../../people/silvio-danese.md)** (10 sources · last seen 2026)
   - first author, ASTRO, subcutaneous guselkumab in UC, week 48 · ECCO Congress 2026
   - ClinicalTrials.gov NCT01520324 · PRINCIPAL_INVESTIGATOR
@@ -39,6 +44,13 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01960439 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01960426 · PRINCIPAL_INVESTIGATOR
   - PubMed ulcerative-colitis:name:feagan|brian g · 19 papers
+- **[Bruce E. Sands](../../../../people/bruce-e-sands.md)** (7 sources · last seen 2026 · industry-paid $138,187 (2025))
+  - first author, integrated 1-year safety of guselkumab in Crohn's and UC · Digestive Disease Week (DDW) 2025
+  - PubMed ulcerative-colitis:name:sands|bruce e · 32 papers
+  - ClinicalTrials.gov NCT05507203 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05507216 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02054533 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05535946 · PRINCIPAL_INVESTIGATOR
 - **[David T. Rubin](../../../../people/david-t-rubin.md)** (7 sources · last seen 2026 · industry-paid $299,672 (2025))
   - first author, QUASAR, predictors of endoscopic remission with guselkumab in UC · ECCO Congress 2026
   - ClinicalTrials.gov NCT06693310 · PRINCIPAL_INVESTIGATOR
@@ -97,6 +109,16 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01193894 · STUDY_CHAIR
   - ClinicalTrials.gov NCT01468090 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT04133194 · PRINCIPAL_INVESTIGATOR
+- **[Hans Herfarth](../../../../people/hans-herfarth.md)** (4 sources · last seen 2025 · auto, not reviewed · industry-paid $13,500 (2025))
+  - ClinicalTrials.gov NCT06696014 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03772145 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01393405 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07237516 · PRINCIPAL_INVESTIGATOR
+- **[Helmut Neumann](../../../../people/helmut-neumann.md)** (4 sources · last seen 2012 · auto, not reviewed)
+  - ClinicalTrials.gov NCT01524120 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01417702 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01417715 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01289366 · PRINCIPAL_INVESTIGATOR
 - **[Jens Kjeldsen](../../../../people/jens-kjeldsen.md)** (4 sources · last seen 2022 · auto, not reviewed)
   - ClinicalTrials.gov NCT05414578 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02445365 · STUDY_CHAIR
@@ -127,9 +149,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04030676 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02367326 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03724929 · PRINCIPAL_INVESTIGATOR
-- **[Bruce E. Sands](../../../../people/bruce-e-sands.md)** (3 sources · last seen 2026 · industry-paid $138,187 (2025))
-  - first author, integrated 1-year safety of guselkumab in Crohn's and UC · Digestive Disease Week (DDW) 2025
-  - PubMed ulcerative-colitis:name:sands|bruce e · 32 papers
 - **[Remo Panaccione](../../../../people/remo-panaccione.md)** (3 sources · last seen 2026)
   - PubMed ulcerative-colitis:name:panaccione|remo · 23 papers
 - **[Alessandro Armuzzi](../../../../people/alessandro-armuzzi.md)** (2 sources · last seen 2026 · auto, not reviewed)
@@ -156,6 +175,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - first author, QUASAR long-term extension, guselkumab in UC, 2-year outcomes · ECCO Congress 2026
 - **[Gary R. Lichtenstein](../../../../people/gary-r-lichtenstein.md)** (1 source · last seen 2025 · industry-paid $48,364 (2025))
   - first author, QUASAR long-term extension, guselkumab in UC through week 92 · Digestive Disease Week (DDW) 2025
+- **[Javier P Gisbert](../../../../people/javier-p-gisbert.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed ulcerative-colitis:orcid:0000-0003-2090-3445 · 20 papers
 - **[Michael Osso](../../../../people/michael-osso.md)** (1 source · last seen 2026)
   - President and CEO, named 2026 National Health Council board chair · Patient organization leaders
 - **[Millie D. Long](../../../../people/millie-d-long.md)** (1 source · last seen 2025)
@@ -168,3 +189,5 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed ulcerative-colitis:orcid:0000-0002-2073-4234 · 22 papers
 - **[Virginia Solitano](../../../../people/virginia-solitano.md)** (1 source · last seen 2025)
   - presenter, placebo rates in UC trials, patient-level meta-analysis · Digestive Disease Week (DDW) 2025
+- **[Wei Zhang](../../../../people/wei-zhang.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed ulcerative-colitis:name:zhang|wei · 20 papers

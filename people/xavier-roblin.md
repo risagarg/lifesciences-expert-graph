@@ -6,6 +6,9 @@ affiliations:
 - text: CHU de SAINT-ETIENNE
   as_of: '2017'
   source: clinicaltrials
+- text: Centre Hospitalier Universitaire de Saint Etienne
+  as_of: '2014'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03182166
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT03724929](https://clinicaltrials.gov/study/NCT03724929) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - CHU de SAINT-ETIENNE (2017)
+- Centre Hospitalier Universitaire de Saint Etienne (2014)

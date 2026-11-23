@@ -6,6 +6,9 @@ affiliations:
 - text: Edith Wolfson Medical Centre, Tel Aviv
   as_of: '2021'
   source: clinicaltrials
+- text: Pediatric Gastroenterology and Nutrition unit, Wolfson MC
+  as_of: '2013'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04186247
@@ -68,3 +71,4 @@ records:
 - ClinicalTrials.gov [NCT01728870](https://clinicaltrials.gov/study/NCT01728870) — PRINCIPAL_INVESTIGATOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 ### Affiliations
 - Edith Wolfson Medical Centre, Tel Aviv (2021)
+- Pediatric Gastroenterology and Nutrition unit, Wolfson MC (2013)

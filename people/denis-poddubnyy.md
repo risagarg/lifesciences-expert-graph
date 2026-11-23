@@ -6,6 +6,9 @@ affiliations:
 - text: Charite University, Berlin, Germany
   as_of: '2021'
   source: clinicaltrials
+- text: Charite University, Dept. Rheumatology CBF
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04434885
@@ -40,3 +43,4 @@ records:
 - ClinicalTrials.gov [NCT01277419](https://clinicaltrials.gov/study/NCT01277419) — STUDY_CHAIR · [Psoriatic arthritis](../tree/therapeutic-areas/immunology/rheumatology/psoriatic-arthritis.md)
 ### Affiliations
 - Charite University, Berlin, Germany (2021)
+- Charite University, Dept. Rheumatology CBF (2020)

@@ -6,6 +6,9 @@ affiliations:
 - text: College of Physicians & Surgeons, Columbia University
   as_of: '2014'
   source: clinicaltrials
+- text: New York Obesity Nutrition Research Center
+  as_of: '2010'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02347007
@@ -110,3 +113,4 @@ records:
 - ClinicalTrials.gov [NCT02347020](https://clinicaltrials.gov/study/NCT02347020) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - College of Physicians & Surgeons, Columbia University (2014)
+- New York Obesity Nutrition Research Center (2010)

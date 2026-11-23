@@ -10,6 +10,9 @@ affiliations:
 - text: Women's College Hospital, University of Toronto
   as_of: '2021'
   source: clinicaltrials
+- text: Women's College Hospital
+  as_of: '2023'
+  source: clinicaltrials
 records:
 - source: pubmed
   id: plaque-psoriasis:orcid:0000-0002-1473-1715
@@ -67,3 +70,4 @@ records:
 ### Affiliations
 - Institute of Medical Science, University of Toronto, Toronto, Ontario, Canada. (2026)
 - Women's College Hospital, University of Toronto (2021)
+- Women's College Hospital (2023)

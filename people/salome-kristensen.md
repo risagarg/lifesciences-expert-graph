@@ -6,6 +6,9 @@ affiliations:
 - text: Department of Rheumatology, Aalborg University Hospital
   as_of: '2020'
   source: clinicaltrials
+- text: Aalborg Universityhospital, Department og Rheumatology
+  as_of: '2013'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04335747
@@ -40,3 +43,4 @@ records:
 - ClinicalTrials.gov [NCT03486613](https://clinicaltrials.gov/study/NCT03486613) — PRINCIPAL_INVESTIGATOR · [Psoriatic arthritis](../tree/therapeutic-areas/immunology/rheumatology/psoriatic-arthritis.md)
 ### Affiliations
 - Department of Rheumatology, Aalborg University Hospital (2020)
+- Aalborg Universityhospital, Department og Rheumatology (2013)

@@ -6,6 +6,9 @@ affiliations:
 - text: JCS BIOCAD
   as_of: '2016'
   source: clinicaltrials
+- text: Vice-president, R&D, International business development BIOCAD
+  as_of: '2017'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02762955
@@ -40,3 +43,4 @@ records:
 - ClinicalTrials.gov [NCT03390101](https://clinicaltrials.gov/study/NCT03390101) — STUDY_CHAIR · [Plaque psoriasis](../tree/therapeutic-areas/immunology/dermatology/psoriasis/plaque-psoriasis.md)
 ### Affiliations
 - JCS BIOCAD (2016)
+- Vice-president, R&D, International business development BIOCAD (2017)

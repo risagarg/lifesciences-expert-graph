@@ -6,6 +6,9 @@ affiliations:
 - text: The Miriam Hospital
   as_of: '2018'
   source: clinicaltrials
+- text: Brown University
+  as_of: '2010'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03488212
@@ -96,3 +99,4 @@ records:
 - ClinicalTrials.gov [NCT01560130](https://clinicaltrials.gov/study/NCT01560130) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - The Miriam Hospital (2018)
+- Brown University (2010)

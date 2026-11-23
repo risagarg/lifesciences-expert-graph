@@ -6,6 +6,9 @@ affiliations:
 - text: University of Minnesota, Department of Pediatrics, Center for Pediatric Obesity Medicine, Minneapolis, MN, USA.
   as_of: '2025'
   source: pubmed
+- text: Department of Pediatrics and Center for Pediatric Obesity Medicine, University of Minnesota Medical School, Minneapolis.
+  as_of: '2026'
+  source: pubmed
 records:
 - source: pubmed
   id: obesity:name:kelly|aaron s
@@ -26,3 +29,4 @@ records:
 - PubMed obesity:name:kelly|aaron s — 13 papers · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - University of Minnesota, Department of Pediatrics, Center for Pediatric Obesity Medicine, Minneapolis, MN, USA. (2025)
+- Department of Pediatrics and Center for Pediatric Obesity Medicine, University of Minnesota Medical School, Minneapolis. (2026)

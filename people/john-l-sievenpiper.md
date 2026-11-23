@@ -6,6 +6,9 @@ affiliations:
 - text: Department of Pathology and Molecular Medicine, McMaster University and Clinical Nutrition and Risk Factor Modification Centre, St. Michael's Hospital
   as_of: '2012'
   source: clinicaltrials
+- text: University of Toronto
+  as_of: '2014'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01594567
@@ -124,3 +127,4 @@ records:
 - ClinicalTrials.gov [NCT02654535](https://clinicaltrials.gov/study/NCT02654535) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - Department of Pathology and Molecular Medicine, McMaster University and Clinical Nutrition and Risk Factor Modification Centre, St. Michael's Hospital (2012)
+- University of Toronto (2014)

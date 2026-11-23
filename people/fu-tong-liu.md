@@ -6,6 +6,9 @@ affiliations:
 - text: University of California, Davis
   as_of: '2004'
   source: clinicaltrials
+- text: Physician with UC Davis Department of Dermatology
+  as_of: '2007'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00367016
@@ -68,3 +71,4 @@ payments:
 - **Industry payments 2025:** $60 from 1 company. Top: Blueprint Medicines Corporation $60 (Food and Beverage). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - University of California, Davis (2004)
+- Physician with UC Davis Department of Dermatology (2007)

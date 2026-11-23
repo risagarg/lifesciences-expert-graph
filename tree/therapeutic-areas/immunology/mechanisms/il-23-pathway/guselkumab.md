@@ -30,6 +30,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - first author, GALAXI 2, GALAXI 3 and GRAVITI, guselkumab in Crohn's through week 96 · ECCO Congress 2026
 - **[Marc Ferrante](../../../../../people/marc-ferrante.md)** (9 sources · last seen 2026)
   - first author, GALAXI 2 & 3, disease duration and guselkumab response in Crohn's · ECCO Congress 2026
+- **[Bruce E. Sands](../../../../../people/bruce-e-sands.md)** (7 sources · last seen 2026 · industry-paid $138,187 (2025))
+  - first author, integrated 1-year safety of guselkumab in Crohn's and UC · Digestive Disease Week (DDW) 2025
 - **[David T. Rubin](../../../../../people/david-t-rubin.md)** (7 sources · last seen 2026 · industry-paid $299,672 (2025))
   - first author, QUASAR, predictors of endoscopic remission with guselkumab in UC · ECCO Congress 2026
 - **[Axel Dignass](../../../../../people/axel-dignass.md)** (6 sources · last seen 2026)
@@ -37,8 +39,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Laurent Peyrin-Biroulet](../../../../../people/laurent-peyrin-biroulet.md)** (4 sources · last seen 2026)
   - first author, QUASAR long-term extension, guselkumab in UC through week 140 · ECCO Congress 2026
   - first author, guselkumab IV or SC induction pharmacokinetics in UC · ECCO Congress 2026
-- **[Bruce E. Sands](../../../../../people/bruce-e-sands.md)** (3 sources · last seen 2026 · industry-paid $138,187 (2025))
-  - first author, integrated 1-year safety of guselkumab in Crohn's and UC · Digestive Disease Week (DDW) 2025
 - **[Remo Panaccione](../../../../../people/remo-panaccione.md)** (3 sources · last seen 2026)
   - first author, GALAXI 2 & 3 long-term extension, guselkumab dose adjustment in Crohn's · ECCO Congress 2026
 - **[Stefan Schreiber](../../../../../people/stefan-schreiber.md)** (2 sources · last seen 2026)

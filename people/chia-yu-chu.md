@@ -6,6 +6,9 @@ affiliations:
 - text: National Taiwan University Hospital
   as_of: '2024'
   source: clinicaltrials
+- text: Dept of Dermatology, NTUH
+  as_of: '2012'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06397911
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT00173498](https://clinicaltrials.gov/study/NCT00173498) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 ### Affiliations
 - National Taiwan University Hospital (2024)
+- Dept of Dermatology, NTUH (2012)

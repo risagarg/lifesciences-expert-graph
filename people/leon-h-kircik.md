@@ -6,6 +6,9 @@ affiliations:
 - text: Derm Research, PLLC
   as_of: '2006'
   source: clinicaltrials
+- text: DermResearch, PLLC
+  as_of: '2013'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00302445
@@ -94,3 +97,4 @@ payments:
 - **Industry payments 2025:** $655,022 from 27 companies. Top: SUN PHARMACEUTICAL INDUSTRIES INC. $130,302 (Compensation for serving as faculty or as a speaker for a medical education program, Consulting Fee); Lilly USA, LLC $98,263 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Consulting Fee); UCB, Inc. $91,329 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Travel and Lodging). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Derm Research, PLLC (2006)
+- DermResearch, PLLC (2013)

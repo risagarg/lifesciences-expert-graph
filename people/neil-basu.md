@@ -6,6 +6,9 @@ affiliations:
 - text: NHS Greater Galsgow and Clyde
   as_of: '2024'
   source: clinicaltrials
+- text: University of Glasgow
+  as_of: '2023'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06240299
@@ -54,3 +57,4 @@ records:
 - ClinicalTrials.gov [NCT05112120](https://clinicaltrials.gov/study/NCT05112120) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - NHS Greater Galsgow and Clyde (2024)
+- University of Glasgow (2023)

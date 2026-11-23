@@ -6,6 +6,9 @@ affiliations:
 - text: NYU Langone Health
   as_of: '2017'
   source: clinicaltrials
+- text: NYU Langone Medical Center
+  as_of: '2022'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03409211
@@ -33,3 +36,4 @@ records:
 - ClinicalTrials.gov [NCT05621369](https://clinicaltrials.gov/study/NCT05621369) — PRINCIPAL_INVESTIGATOR · [Psoriatic arthritis](../tree/therapeutic-areas/immunology/rheumatology/psoriatic-arthritis.md)
 ### Affiliations
 - NYU Langone Health (2017)
+- NYU Langone Medical Center (2022)

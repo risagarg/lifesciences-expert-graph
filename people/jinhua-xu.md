@@ -6,6 +6,9 @@ affiliations:
 - text: Shanghai Huanshan Hospital Fudan University-Dermatology
   as_of: '2023'
   source: clinicaltrials
+- text: Huashan Hospital
+  as_of: '2023'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT05536726
@@ -40,3 +43,4 @@ records:
 - ClinicalTrials.gov [NCT05604898](https://clinicaltrials.gov/study/NCT05604898) — PRINCIPAL_INVESTIGATOR · [Plaque psoriasis](../tree/therapeutic-areas/immunology/dermatology/psoriasis/plaque-psoriasis.md)
 ### Affiliations
 - Shanghai Huanshan Hospital Fudan University-Dermatology (2023)
+- Huashan Hospital (2023)

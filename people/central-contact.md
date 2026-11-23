@@ -6,6 +6,9 @@ affiliations:
 - text: Astellas Pharma GmbH
   as_of: '2000'
   source: clinicaltrials
+- text: Astellas Pharma Europe B.V.
+  as_of: '2003'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00534508
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT00801957](https://clinicaltrials.gov/study/NCT00801957) — STUDY_CHAIR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 ### Affiliations
 - Astellas Pharma GmbH (2000)
+- Astellas Pharma Europe B.V. (2003)

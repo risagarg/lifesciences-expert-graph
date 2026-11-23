@@ -9,6 +9,9 @@ affiliations:
 - text: Paris-Saclay University, INSERM UMR1184, Center for Immunology of Viral Infections and Autoimmune Diseases (IMVA-HB/IDMIT/CEA), Le Kremlin Bicêtre, France.
   as_of: '2026'
   source: pubmed
+- text: Assistance Publique - Hôpitaux de Paris
+  as_of: '2004'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01160666
@@ -58,3 +61,4 @@ records:
 ### Affiliations
 - Rheumatology Department of BICETRE Hospital (2010)
 - Paris-Saclay University, INSERM UMR1184, Center for Immunology of Viral Infections and Autoimmune Diseases (IMVA-HB/IDMIT/CEA), Le Kremlin Bicêtre, France. (2026)
+- Assistance Publique - Hôpitaux de Paris (2004)

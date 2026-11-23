@@ -6,6 +6,9 @@ affiliations:
 - text: Taipei Veterans General Hospital, Taiwan
   as_of: '2025'
   source: clinicaltrials
+- text: Center for Traditional Medicine, Taipei Veterans General Hospital, Taipei, Taiwan
+  as_of: '2023'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06771427
@@ -61,3 +64,4 @@ records:
 - ClinicalTrials.gov [NCT03935373](https://clinicaltrials.gov/study/NCT03935373) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Taipei Veterans General Hospital, Taiwan (2025)
+- Center for Traditional Medicine, Taipei Veterans General Hospital, Taipei, Taiwan (2023)

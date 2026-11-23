@@ -6,6 +6,9 @@ affiliations:
 - text: Centre de Pharmacologie Clinique Appliquée à la Dermatologie (CPCAD), Hôpital l'Archet 2, 151 route Saint-Antoine de Ginestière 06202 Nice Cedex 3, France
   as_of: '2012'
   source: clinicaltrials
+- text: Centre de Pharmacologie Clinique Appliquée à la Dermatologie (CPCAD), Hôpital l'Archet 2, 06202 Nice Cedex 3, France
+  as_of: '2011'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01580488
@@ -61,3 +64,4 @@ records:
 - ClinicalTrials.gov [NCT01837576](https://clinicaltrials.gov/study/NCT01837576) — PRINCIPAL_INVESTIGATOR · [Plaque psoriasis](../tree/therapeutic-areas/immunology/dermatology/psoriasis/plaque-psoriasis.md)
 ### Affiliations
 - Centre de Pharmacologie Clinique Appliquée à la Dermatologie (CPCAD), Hôpital l'Archet 2, 151 route Saint-Antoine de Ginestière 06202 Nice Cedex 3, France (2012)
+- Centre de Pharmacologie Clinique Appliquée à la Dermatologie (CPCAD), Hôpital l'Archet 2, 06202 Nice Cedex 3, France (2011)

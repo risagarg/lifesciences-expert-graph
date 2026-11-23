@@ -9,6 +9,9 @@ affiliations:
 - text: Department of Dermatology, Zealand University Hospital, Roskilde, Denmark.
   as_of: '2026'
   source: pubmed
+- text: Dermatologisk Afdeling, Roskilde, Denmark
+  as_of: '2015'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04982432
@@ -52,3 +55,4 @@ orcid: 0000-0002-0712-2540
 ### Affiliations
 - Zealand University Hospital (2021)
 - Department of Dermatology, Zealand University Hospital, Roskilde, Denmark. (2026)
+- Dermatologisk Afdeling, Roskilde, Denmark (2015)

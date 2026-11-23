@@ -6,6 +6,9 @@ affiliations:
 - text: Shanghai Yueyang Integrated Medicine Hospital
   as_of: '2019'
   source: clinicaltrials
+- text: Department of dermatology, Shanghai Yueyang Integrated Medicine Hospital, Shanghai
+  as_of: '2019'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03952676
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT03953885](https://clinicaltrials.gov/study/NCT03953885) — STUDY_CHAIR · [Plaque psoriasis](../tree/therapeutic-areas/immunology/dermatology/psoriasis/plaque-psoriasis.md)
 ### Affiliations
 - Shanghai Yueyang Integrated Medicine Hospital (2019)
+- Department of dermatology, Shanghai Yueyang Integrated Medicine Hospital, Shanghai (2019)

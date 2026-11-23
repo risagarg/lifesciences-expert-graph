@@ -6,6 +6,9 @@ affiliations:
 - text: Hospital of Vestfold
   as_of: '2005'
   source: clinicaltrials
+- text: Vestfold Hospital Trust/The Hospital of Vestfold
+  as_of: '2009'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00273104
@@ -103,3 +106,4 @@ records:
 - ClinicalTrials.gov [NCT02386917](https://clinicaltrials.gov/study/NCT02386917) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - Hospital of Vestfold (2005)
+- Vestfold Hospital Trust/The Hospital of Vestfold (2009)

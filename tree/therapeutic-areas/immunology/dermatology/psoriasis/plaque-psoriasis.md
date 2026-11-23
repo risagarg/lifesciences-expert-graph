@@ -37,7 +37,7 @@ summary: The most common form of psoriasis. All the approved drugs in the tree a
 - ← indicated for · [Deucravacitinib](../../mechanisms/tyk2-inhibitors/deucravacitinib.md)
 - ← in development for · [Envudeucitinib](../../mechanisms/tyk2-inhibitors/envudeucitinib.md)
 - ← in development for · [Zasocitinib](../../mechanisms/tyk2-inhibitors/zasocitinib.md)
-### Experts on Plaque psoriasis (124)
+### Experts on Plaque psoriasis (125)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -277,6 +277,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Jashin J. Wu](../../../../../people/jashin-j-wu.md)** (2 sources · last seen 2020 · industry-paid $138,681 (2025))
   - guideline co-author, author 30 · AAD-NPF psoriasis guidelines - biologics (2019)
   - guideline co-author, author 32 · AAD-NPF psoriasis guidelines - systemic nonbiologic therapies (2020)
+- **[Jason J Emer](../../../../../people/jason-j-emer.md)** (2 sources · last seen 2009 · auto, not reviewed · industry-paid $1,193 (2025))
+  - ClinicalTrials.gov NCT01205880 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01111123 · PRINCIPAL_INVESTIGATOR
 - **[Jason Lichten](../../../../../people/jason-lichten.md)** (2 sources · last seen 2020)
   - guideline co-author, author 21 · AAD-NPF psoriasis guidelines - biologics (2019)
   - guideline co-author, author 18 · AAD-NPF psoriasis guidelines - systemic nonbiologic therapies (2020)

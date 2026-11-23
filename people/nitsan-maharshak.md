@@ -6,6 +6,9 @@ affiliations:
 - text: Sourasky Medical Center and Tel-Aviv University
   as_of: '2019'
   source: clinicaltrials
+- text: Tel Aviv Medical Center
+  as_of: '2025'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06515171
@@ -61,3 +64,4 @@ records:
 - ClinicalTrials.gov [NCT05554445](https://clinicaltrials.gov/study/NCT05554445) — PRINCIPAL_INVESTIGATOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 ### Affiliations
 - Sourasky Medical Center and Tel-Aviv University (2019)
+- Tel Aviv Medical Center (2025)

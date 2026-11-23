@@ -6,6 +6,9 @@ affiliations:
 - text: University Hospital, Montpellier
   as_of: '2012'
   source: clinicaltrials
+- text: CHRU de Montpellier
+  as_of: '2016'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01642706
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT01722617](https://clinicaltrials.gov/study/NCT01722617) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - University Hospital, Montpellier (2012)
+- CHRU de Montpellier (2016)

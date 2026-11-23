@@ -6,6 +6,9 @@ affiliations:
 - text: University of Rochester
   as_of: '2006'
   source: clinicaltrials
+- text: Department of Dermatology University of Rochester
+  as_of: '2014'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00515047
@@ -86,3 +89,4 @@ payments:
 - **Industry payments 2025:** $46,525 from 8 companies. Top: GENZYME CORPORATION $33,595 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Food and Beverage); UCB SA $4,950 (Consulting Fee); Amgen Inc. $3,305 (Consulting Fee). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - University of Rochester (2006)
+- Department of Dermatology University of Rochester (2014)

@@ -11,6 +11,9 @@ affiliations:
 - text: Innovaderm Research Inc.
   as_of: '2023'
   source: clinicaltrials
+- text: Innovaderm Research
+  as_of: '2009'
+  source: clinicaltrials
 evidence:
 - node: evidence/trials/iconic-lead
   role: trial publication author
@@ -207,3 +210,4 @@ Full name from the AAD 2025 report, where Robert Bissonnette presented ICONIC-LE
 ### Affiliations
 - Innovaderm Research, Montreal, Canada (lead investigator and chairman) (2025)
 - Innovaderm Research Inc. (2023)
+- Innovaderm Research (2009)

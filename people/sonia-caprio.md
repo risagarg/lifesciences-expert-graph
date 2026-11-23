@@ -6,6 +6,9 @@ affiliations:
 - text: Yale University
   as_of: '2010'
   source: clinicaltrials
+- text: Yale Pediatric Endocrinology
+  as_of: '1999'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01725035
@@ -131,3 +134,4 @@ payments:
 - **Industry payments 2025:** $35,625 from 1 company. Top: Eli Lilly and Company $35,625 (Consulting Fee). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Yale University (2010)
+- Yale Pediatric Endocrinology (1999)

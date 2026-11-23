@@ -6,6 +6,9 @@ affiliations:
 - text: Hamilton Health Sciences, McMaster University
   as_of: '2012'
   source: clinicaltrials
+- text: HHSC/McMaster
+  as_of: '2022'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01545908
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT02606032](https://clinicaltrials.gov/study/NCT02606032) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - Hamilton Health Sciences, McMaster University (2012)
+- HHSC/McMaster (2022)

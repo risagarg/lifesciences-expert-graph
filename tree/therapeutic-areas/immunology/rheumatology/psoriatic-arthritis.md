@@ -13,7 +13,7 @@ summary: Shares many drugs with psoriasis, so the same experts often overlap. No
 - ← covers · [ACR Convergence 2025](../../../evidence/conferences/acr-convergence-2025.md)
 - ← covers · [EULAR Congress 2026](../../../evidence/conferences/eular-2026.md)
 - ← covers · [Maui Derm Hawaii 2026](../../../evidence/conferences/maui-derm-2026.md)
-### Experts on Psoriatic arthritis (40)
+### Experts on Psoriatic arthritis (44)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -42,12 +42,20 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Jamil Natour](../../../../people/jamil-natour.md)** (6 sources · last seen 2020 · auto, not reviewed)
   - ClinicalTrials.gov NCT02598739 · STUDY_CHAIR
   - ClinicalTrials.gov NCT04304326 · STUDY_CHAIR
+- **[Georg Schett](../../../../people/georg-schett.md)** (6 sources · last seen 2026 · auto, not reviewed)
+  - PubMed psoriatic-arthritis:name:schett|georg · 31 papers
 - **[Alexis Ogdie-Beatty](../../../../people/alexis-ogdie-beatty.md)** (5 sources · last seen 2023 · auto, not reviewed)
   - ClinicalTrials.gov NCT04180904 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05669833 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03737045 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05631223 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02912221 · PRINCIPAL_INVESTIGATOR
+- **[Eisa Mohammed Hegazy](../../../../people/eisa-mohammed-hegazy.md)** (5 sources · last seen 2026 · auto, not reviewed)
+  - ClinicalTrials.gov NCT06729463 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT07128472 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT06870500 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT07086924 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT07946497 · STUDY_CHAIR
 - **[Joseph Merola](../../../../people/joseph-merola.md)** (5 sources · last seen 2026 · industry-paid $157,372 (2025))
   - presenter, late-breaker: BE BOLD, bimekizumab vs risankizumab in PsA, week 16 · EULAR Congress 2026
   - PubMed psoriatic-arthritis:name:merola|joseph f · 52 papers
@@ -56,11 +64,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT03456206 · PRINCIPAL_INVESTIGATOR
 - **[Linda Stein Gold](../../../../people/l-gold.md)** (5 sources · last seen 2026)
   - panelist, Psoriasis Update 2026 (psoriasis and psoriatic arthritis) · Maui Derm Hawaii 2026
-- **[Eisa Mohammed Hegazy](../../../../people/eisa-mohammed-hegazy.md)** (4 sources · last seen 2025 · auto, not reviewed)
-  - ClinicalTrials.gov NCT06729463 · STUDY_CHAIR
-  - ClinicalTrials.gov NCT07128472 · STUDY_DIRECTOR
-  - ClinicalTrials.gov NCT06870500 · STUDY_DIRECTOR
-  - ClinicalTrials.gov NCT07086924 · STUDY_CHAIR
 - **[Laura C. Coates](../../../../people/laura-c-coates.md)** (4 sources · last seen 2026)
   - interviewed on new data, TOGETHER-PsA, ixekizumab with tirzepatide in PsA with obesity or overweight · EULAR Congress 2026
   - PubMed psoriatic-arthritis:orcid:0000-0002-4756-663X · 97 papers
@@ -97,18 +100,30 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Anna Abou-Raya](../../../../people/anna-abou-raya.md)** (2 sources · last seen 2013 · auto, not reviewed)
   - ClinicalTrials.gov NCT02188654 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02188641 · PRINCIPAL_INVESTIGATOR
+- **[Begüm Güneş](../../../../people/begum-gunes.md)** (2 sources · last seen 2021 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04277832 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04709354 · PRINCIPAL_INVESTIGATOR
 - **[Dominique LP Baeten](../../../../people/dominique-lp-baeten.md)** (2 sources · last seen 2015 · auto, not reviewed)
   - ClinicalTrials.gov NCT01871649 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03565042 · PRINCIPAL_INVESTIGATOR
+- **[Eva Klingberg](../../../../people/eva-klingberg.md)** (2 sources · last seen 2020 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04190758 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02917434 · PRINCIPAL_INVESTIGATOR
 - **[Jette Primdahl](../../../../people/jette-primdahl.md)** (2 sources · last seen 2024 · auto, not reviewed)
   - ClinicalTrials.gov NCT06583980 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06666452 · STUDY_DIRECTOR
 - **[Jose Scher](../../../../people/jose-scher.md)** (2 sources · last seen 2022 · auto, not reviewed)
   - ClinicalTrials.gov NCT03409211 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05621369 · PRINCIPAL_INVESTIGATOR
+- **[Maja S Kragsnaes](../../../../people/maja-s-kragsnaes.md)** (2 sources · last seen 2023 · auto, not reviewed)
+  - ClinicalTrials.gov NCT03248284 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04924270 · PRINCIPAL_INVESTIGATOR
 - **[Merete L Hetland](../../../../people/merete-l-hetland.md)** (2 sources · last seen 2015 · auto, not reviewed)
   - ClinicalTrials.gov NCT03214263 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03496831 · STUDY_CHAIR
+- **[Nahide Onsun](../../../../people/nahide-onsun.md)** (2 sources · last seen 2021 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04277832 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT04709354 · STUDY_DIRECTOR
 - **[Sibel Z Aydin](../../../../people/sibel-z-aydin.md)** (2 sources · last seen 2023 · auto, not reviewed)
   - ClinicalTrials.gov NCT06580886 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04587362 · PRINCIPAL_INVESTIGATOR
@@ -117,8 +132,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01581294 · PRINCIPAL_INVESTIGATOR
 - **[E. James Song](../../../../people/e-james-song.md)** (2 sources · last seen 2026)
   - panelist, Psoriasis Update 2026 (psoriasis and psoriatic arthritis) · Maui Derm Hawaii 2026
-- **[Georg Schett](../../../../people/georg-schett.md)** (2 sources · last seen 2026 · auto, not reviewed)
-  - PubMed psoriatic-arthritis:name:schett|georg · 31 papers
 - **[Laure Gossec](../../../../people/laure-gossec.md)** (2 sources · last seen 2026 · auto, not reviewed)
   - PubMed psoriatic-arthritis:orcid:0000-0002-4528-310X · 54 papers
 - **[Philip S Helliwell](../../../../people/philip-s-helliwell.md)** (2 sources · last seen 2026 · auto, not reviewed)

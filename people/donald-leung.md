@@ -6,6 +6,12 @@ affiliations:
 - text: National Jewish Health
   as_of: '2009'
   source: clinicaltrials
+- text: 'National Jewish Health: Division of Pediatric Allergy and Clinical Immunology'
+  as_of: '2017'
+  source: clinicaltrials
+- text: 'Department of Pediatrics, National Jewish Health, Denver, Colorado. Electronic address: LeungD@NJHealth.org.'
+  as_of: '2026'
+  source: pubmed
 records:
 - source: clinicaltrials
   id: NCT00822276
@@ -85,16 +91,22 @@ records:
   covers: therapeutic-areas/immunology/dermatology/atopic-dermatitis
   year: '2019'
   url: https://clinicaltrials.gov/study/NCT02910791
+- source: pubmed
+  id: atopic-dermatitis:name:leung|donald y m
+  covers: therapeutic-areas/immunology/dermatology/atopic-dermatitis
+  papers: 27
+  pmids: 42578672 42217752 41611123 41136089 41005294 39945702 39863059 39406204 39343173 39179300 38839138 38442771 38432782 38309944 38253125 38142858 38006973 37595740 37442541 37315812
+  year: '2026'
 ---
 
 <!-- GENERATED: edit above this line; run python3 scripts/build.py -->
 
 **Path:** [All experts](../EXPERTS.md) / Donald Leung
 
-**13 sources · last seen 2025 · auto, not reviewed**
+**14 sources · last seen 2026 · auto, not reviewed**
 ### Expertise
-- [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md) (13)
-### Data records (13)
+- [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md) (14)
+### Data records (14)
 - ClinicalTrials.gov [NCT00822276](https://clinicaltrials.gov/study/NCT00822276) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 - ClinicalTrials.gov [NCT05436535](https://clinicaltrials.gov/study/NCT05436535) — STUDY_CHAIR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 - ClinicalTrials.gov [NCT01737710](https://clinicaltrials.gov/study/NCT01737710) — STUDY_CHAIR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
@@ -108,5 +120,8 @@ records:
 - ClinicalTrials.gov [NCT03168113](https://clinicaltrials.gov/study/NCT03168113) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 - ClinicalTrials.gov [NCT01518478](https://clinicaltrials.gov/study/NCT01518478) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 - ClinicalTrials.gov [NCT02910791](https://clinicaltrials.gov/study/NCT02910791) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
+- PubMed atopic-dermatitis:name:leung|donald y m — 27 papers · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 ### Affiliations
 - National Jewish Health (2009)
+- National Jewish Health: Division of Pediatric Allergy and Clinical Immunology (2017)
+- Department of Pediatrics, National Jewish Health, Denver, Colorado. Electronic address: LeungD@NJHealth.org. (2026)

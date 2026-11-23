@@ -6,6 +6,9 @@ affiliations:
 - text: Clinic for Dermatology, Venereology and Allergy, University Clinic Schleswig-Holstein, Campus Kiel
   as_of: '2016'
   source: clinicaltrials
+- text: Klinik für Dermatologie, Venerologie und Allergologie
+  as_of: '2018'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02881346
@@ -40,3 +43,4 @@ records:
 - ClinicalTrials.gov [NCT03591887](https://clinicaltrials.gov/study/NCT03591887) — PRINCIPAL_INVESTIGATOR · [Plaque psoriasis](../tree/therapeutic-areas/immunology/dermatology/psoriasis/plaque-psoriasis.md)
 ### Affiliations
 - Clinic for Dermatology, Venereology and Allergy, University Clinic Schleswig-Holstein, Campus Kiel (2016)
+- Klinik für Dermatologie, Venerologie und Allergologie (2018)

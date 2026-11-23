@@ -6,6 +6,9 @@ affiliations:
 - text: KU/UZ Leuven
   as_of: '2020'
   source: clinicaltrials
+- text: UZ Leuven, Belgium
+  as_of: '2022'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04883840
@@ -54,3 +57,4 @@ records:
 - ClinicalTrials.gov [NCT05507203](https://clinicaltrials.gov/study/NCT05507203) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - KU/UZ Leuven (2020)
+- UZ Leuven, Belgium (2022)

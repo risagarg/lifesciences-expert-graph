@@ -6,6 +6,9 @@ affiliations:
 - text: Psoriasis Treatment Center of Central New Jersey, East Windsor, NJ
   as_of: '2013'
   source: clinicaltrials
+- text: Psoriasis Treatment Center of Central New Jersey
+  as_of: '2008'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01982552
@@ -101,3 +104,4 @@ payments:
 - **Industry payments 2025:** $218,714 from 19 companies. Top: Lilly USA, LLC $65,825 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Travel and Lodging); ABBVIE INC. $59,756 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Consulting Fee); Incyte Corporation $30,145 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Travel and Lodging). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Psoriasis Treatment Center of Central New Jersey, East Windsor, NJ (2013)
+- Psoriasis Treatment Center of Central New Jersey (2008)

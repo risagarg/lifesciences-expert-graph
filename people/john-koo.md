@@ -6,6 +6,9 @@ affiliations:
 - text: University of California, San Francisco
   as_of: '2009'
   source: clinicaltrials
+- text: UCSF Psoriasis and Skin Treatment Center, Department of Dermatology, University of California, San Francisco
+  as_of: '2008'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00924950
@@ -94,3 +97,4 @@ payments:
 - **Industry payments 2025:** $420,914 from 19 companies. Top: SUN PHARMACEUTICAL INDUSTRIES INC. $117,976 (Compensation for serving as faculty or as a speaker for a medical education program, Travel and Lodging); Lilly USA, LLC $88,263 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Travel and Lodging); PFIZER INC. $55,585 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Consulting Fee). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - University of California, San Francisco (2009)
+- UCSF Psoriasis and Skin Treatment Center, Department of Dermatology, University of California, San Francisco (2008)

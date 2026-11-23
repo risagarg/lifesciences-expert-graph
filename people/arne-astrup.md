@@ -6,6 +6,9 @@ affiliations:
 - text: Department of Human Nutrition, Faculty of LIFE Sciences, University of Copenhagen
   as_of: '2009'
   source: clinicaltrials
+- text: Department of Nutrition, Exercise and Sports
+  as_of: '2013'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01198431
@@ -208,3 +211,4 @@ records:
 - ClinicalTrials.gov [NCT00611416](https://clinicaltrials.gov/study/NCT00611416) — STUDY_CHAIR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - Department of Human Nutrition, Faculty of LIFE Sciences, University of Copenhagen (2009)
+- Department of Nutrition, Exercise and Sports (2013)

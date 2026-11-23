@@ -6,6 +6,9 @@ affiliations:
 - text: Clinique Universitaire Saint-Luc
   as_of: '2016'
   source: clinicaltrials
+- text: UCLouvain - IREC
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02928276
@@ -68,3 +71,4 @@ records:
 - ClinicalTrials.gov [NCT00396747](https://clinicaltrials.gov/study/NCT00396747) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Clinique Universitaire Saint-Luc (2016)
+- UCLouvain - IREC (2020)

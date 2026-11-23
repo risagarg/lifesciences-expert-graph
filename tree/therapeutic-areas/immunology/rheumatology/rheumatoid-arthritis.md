@@ -11,7 +11,7 @@ summary: Not built out yet.
 **Path:** [Healthcare & Life Sciences](../../../README.md) / [Therapeutic areas](../../README.md) / [Immunology & inflammation](../README.md) / [Rheumatology](README.md) / Rheumatoid arthritis
 ### Connections
 - ← covers · [ACR Convergence 2025](../../../evidence/conferences/acr-convergence-2025.md)
-### Experts on Rheumatoid arthritis (62)
+### Experts on Rheumatoid arthritis (66)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Boehringer Ingelheim](../../../../people/boehringer-ingelheim.md)** (17 sources · last seen 2016 · auto, not reviewed)
@@ -70,11 +70,23 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT06475027 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03937271 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03935373 · PRINCIPAL_INVESTIGATOR
+- **[Georg Schett](../../../../people/georg-schett.md)** (6 sources · last seen 2026 · auto, not reviewed)
+  - PubMed rheumatoid-arthritis:name:schett|georg · 18 papers
+  - ClinicalTrials.gov NCT01864265 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT02778789 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07946367 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02779114 · STUDY_DIRECTOR
 - **[Jamil Natour](../../../../people/jamil-natour.md)** (6 sources · last seen 2020 · auto, not reviewed)
   - ClinicalTrials.gov NCT00832910 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT00506896 · STUDY_CHAIR
   - ClinicalTrials.gov NCT01476865 · STUDY_CHAIR
   - ClinicalTrials.gov NCT02370225 · STUDY_CHAIR
+- **[Claire Daien](../../../../people/claire-daien.md)** (5 sources · last seen 2025)
+  - presenter, late-breaker: SUPERFIBRE, fiber supplementation in RA · ACR Convergence 2025
+  - ClinicalTrials.gov NCT03755297 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04421313 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04530305 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05198271 · STUDY_DIRECTOR
 - **[Jennifer M Hootman](../../../../people/jennifer-m-hootman.md)** (5 sources · last seen 2009 · auto, not reviewed)
   - ClinicalTrials.gov NCT00526201 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT00526435 · STUDY_DIRECTOR
@@ -119,6 +131,16 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04655612 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT02547493 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01722617 · PRINCIPAL_INVESTIGATOR
+- **[Jiang Quan](../../../../people/jiang-quan.md)** (4 sources · last seen 2021 · auto, not reviewed)
+  - ClinicalTrials.gov NCT02551575 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT03337815 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT04884880 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03324412 · STUDY_DIRECTOR
+- **[Madhav Thambisetty](../../../../people/madhav-thambisetty.md)** (4 sources · last seen 2020 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04529902 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04691505 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04529876 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04529863 · PRINCIPAL_INVESTIGATOR
 - **[Norman B Gaylis](../../../../people/norman-b-gaylis.md)** (4 sources · last seen 2013 · auto, not reviewed · industry-paid $237 (2025))
   - ClinicalTrials.gov NCT00425932 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01351480 · PRINCIPAL_INVESTIGATOR
@@ -139,16 +161,17 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04136262 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02818361 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04170504 · PRINCIPAL_INVESTIGATOR
-- **[Georg Schett](../../../../people/georg-schett.md)** (2 sources · last seen 2026 · auto, not reviewed)
-  - PubMed rheumatoid-arthritis:name:schett|georg · 18 papers
+- **[Rishi J Desai](../../../../people/rishi-j-desai.md)** (4 sources · last seen 2020 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04529902 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04691505 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04529876 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04529863 · PRINCIPAL_INVESTIGATOR
 - **[Ara Dikranian](../../../../people/ara-dikranian.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $365,575 (2025))
   - Medicare Part D 2013:1609962026:rheumatoid-arthritis · 350 claims
 - **[Brent Flickinger](../../../../people/brent-flickinger.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $3,607 (2025))
   - Medicare Part D 2013:1902914872:rheumatoid-arthritis · 126 claims
 - **[Bryant R England](../../../../people/bryant-r-england.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed rheumatoid-arthritis:name:england|bryant r · 14 papers
-- **[Claire Daien](../../../../people/claire-daien.md)** (1 source · last seen 2025)
-  - presenter, late-breaker: SUPERFIBRE, fiber supplementation in RA · ACR Convergence 2025
 - **[David Mandel](../../../../people/david-mandel.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $50,064 (2025))
   - Medicare Part D 2013:1558369553:rheumatoid-arthritis · 174 claims
 - **[Edmund Lacour](../../../../people/edmund-lacour.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $1,201 (2025))
@@ -197,6 +220,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed rheumatoid-arthritis:name:giacomelli|roberto · 17 papers
 - **[Shabana Karim](../../../../people/shabana-karim.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $1,619 (2025))
   - Medicare Part D 2013:1992903355:rheumatoid-arthritis · 142 claims
+- **[Shiro Imagama](../../../../people/shiro-imagama.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed rheumatoid-arthritis:name:imagama|shiro · 13 papers
 - **[Sumeet Bhinder](../../../../people/sumeet-bhinder.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $269 (2025))
   - Medicare Part D 2013:1881776094:rheumatoid-arthritis · 161 claims
 - **[Ted R Mikuls](../../../../people/ted-r-mikuls.md)** (1 source · last seen 2026 · auto, not reviewed · industry-paid $7,155 (2025))

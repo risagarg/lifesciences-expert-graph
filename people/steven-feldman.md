@@ -9,6 +9,9 @@ affiliations:
 - text: Department of Dermatology, Wake Forest University School of Medicine, Center for Dermatology Research, Winston-Salem, North Carolina.
   as_of: '2026'
   source: pubmed
+- text: Wake Forest University
+  as_of: '2008'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03849404
@@ -87,3 +90,4 @@ records:
 ### Affiliations
 - Wake Forest University Health Sciences (2019)
 - Department of Dermatology, Wake Forest University School of Medicine, Center for Dermatology Research, Winston-Salem, North Carolina. (2026)
+- Wake Forest University (2008)
