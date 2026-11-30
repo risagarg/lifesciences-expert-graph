@@ -12,6 +12,9 @@ affiliations:
 - text: University of Erlangen-Nuremberg, Department of Internal Medicine 3, Rheumatology & Immunology
   as_of: '2013'
   source: clinicaltrials
+- text: University of Erlangen-Nürnberg
+  as_of: '2026'
+  source: clinicaltrials
 records:
 - source: pubmed
   id: psoriatic-arthritis:name:schett|georg
@@ -70,3 +73,4 @@ records:
 - Department of Medicine 3 - Rheumatology and Immunology, Friedrich-Alexander-Universität (FAU) Erlangen-Nürnberg and Universitaetsklinikum Erlangen, Erlangen, Germany; Deutsches Zentrum Immuntherapie (DZI), Friedrich-Alexander-Universität (FAU) Erlangen-Nürnberg and Universitaetsklinikum Erlangen, Erlangen, Germany. (2026)
 - Department of Internal Medicine 3, Rheumatology and Immunology, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU) and Universitätsklinikum Erlangen, 91054 Erlangen, Germany; Deutsches Zentrum Immuntherapie (DZI), Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU) and Universitätsklinikum Erlangen, 91054 Erlangen, Germany. (2026)
 - University of Erlangen-Nuremberg, Department of Internal Medicine 3, Rheumatology & Immunology (2013)
+- University of Erlangen-Nürnberg (2026)

@@ -6,6 +6,9 @@ affiliations:
 - text: Gentofte university hospital, Hellerup, Denmark
   as_of: '2019'
   source: clinicaltrials
+- text: Gentofte Hospital
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04315350
@@ -89,3 +92,4 @@ records:
 - ClinicalTrials.gov [NCT04613700](https://clinicaltrials.gov/study/NCT04613700) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - Gentofte university hospital, Hellerup, Denmark (2019)
+- Gentofte Hospital (2020)

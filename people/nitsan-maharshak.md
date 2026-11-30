@@ -9,6 +9,9 @@ affiliations:
 - text: Tel Aviv Medical Center
   as_of: '2025'
   source: clinicaltrials
+- text: Tel Aviv Medical Center- Head of Inflammatory Bowel Disease Center
+  as_of: '2019'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06515171
@@ -65,3 +68,4 @@ records:
 ### Affiliations
 - Sourasky Medical Center and Tel-Aviv University (2019)
 - Tel Aviv Medical Center (2025)
+- Tel Aviv Medical Center- Head of Inflammatory Bowel Disease Center (2019)

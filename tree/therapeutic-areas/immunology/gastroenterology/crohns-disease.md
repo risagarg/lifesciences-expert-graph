@@ -12,7 +12,7 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Digestive Disease Week (DDW) 2025](../../../evidence/conferences/ddw-2025.md)
 - ← covers · [ECCO Congress 2026](../../../evidence/conferences/ecco-2026.md)
-### Experts on Crohn's disease (50)
+### Experts on Crohn's disease (51)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Siew Chien Ng](../../../../people/siew-chien-ng.md)** (13 sources · last seen 2022 · auto, not reviewed)
@@ -25,10 +25,13 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT03994224 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05598489 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05611866 · PRINCIPAL_INVESTIGATOR
-- **[Silvio Danese](../../../../people/silvio-danese.md)** (10 sources · last seen 2026)
+- **[Silvio Danese](../../../../people/silvio-danese.md)** (13 sources · last seen 2026)
   - first author, GALAXI 2 & 3, extraintestinal manifestations in Crohn's · ECCO Congress 2026
   - PubMed crohns-disease:name:danese|silvio · 62 papers
   - PubMed crohns-disease:orcid:0000-0001-7341-1351 · 39 papers
+  - ClinicalTrials.gov NCT06833021 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT01541579 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06720961 · PRINCIPAL_INVESTIGATOR
 - **[Amy Lightner](../../../../people/amy-lightner.md)** (9 sources · last seen 2022 · auto, not reviewed)
   - ClinicalTrials.gov NCT05407766 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05075811 · PRINCIPAL_INVESTIGATOR
@@ -123,6 +126,17 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04997733 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT07172945 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02726243 · PRINCIPAL_INVESTIGATOR
+- **[Lee Denson](../../../../people/lee-denson.md)** (6 sources · last seen 2023 · auto, not reviewed)
+  - ClinicalTrials.gov NCT00109473 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01536509 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT05781152 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01966744 · STUDY_CHAIR
+- **[Parakkal Deepak](../../../../people/parakkal-deepak.md)** (5 sources · last seen 2026 · industry-paid $121,668 (2025))
+  - first author, GALAXI and GRAVITI, guselkumab induction by weight and BMI in Crohn's · ECCO Congress 2026
+  - ClinicalTrials.gov NCT07782021 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06976853 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03646708 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03142321 · PRINCIPAL_INVESTIGATOR
 - **[Yaron Ilan](../../../../people/yaron-ilan.md)** (5 sources · last seen 2011 · auto, not reviewed)
   - ClinicalTrials.gov NCT02185183 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT01094613 · PRINCIPAL_INVESTIGATOR
@@ -158,6 +172,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT03218202 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03477032 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03220841 · PRINCIPAL_INVESTIGATOR
+- **[Gordon Moran](../../../../people/gordon-moran.md)** (4 sources · last seen 2022 · auto, not reviewed)
+  - ClinicalTrials.gov NCT03261206 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05572008 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06956703 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03325582 · PRINCIPAL_INVESTIGATOR
 - **[Guillermo Tearney](../../../../people/guillermo-tearney.md)** (4 sources · last seen 2026 · auto, not reviewed)
   - ClinicalTrials.gov NCT04565821 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT07352995 · PRINCIPAL_INVESTIGATOR
@@ -168,11 +187,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01593462 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04088773 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06533228 · PRINCIPAL_INVESTIGATOR
-- **[Lee Denson](../../../../people/lee-denson.md)** (4 sources · last seen 2023 · auto, not reviewed)
-  - ClinicalTrials.gov NCT00109473 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT01536509 · STUDY_CHAIR
-  - ClinicalTrials.gov NCT05781152 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT01966744 · STUDY_CHAIR
 - **[Michael Kamm](../../../../people/michael-kamm.md)** (4 sources · last seen 2018 · auto, not reviewed)
   - ClinicalTrials.gov NCT03222011 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03218202 · PRINCIPAL_INVESTIGATOR
@@ -223,7 +237,5 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed crohns-disease:name:fumery|mathurin · 27 papers
 - **[Michael Osso](../../../../people/michael-osso.md)** (1 source · last seen 2026)
   - President and CEO, named 2026 National Health Council board chair · Patient organization leaders
-- **[Parakkal Deepak](../../../../people/parakkal-deepak.md)** (1 source · last seen 2026 · industry-paid $121,668 (2025))
-  - first author, GALAXI and GRAVITI, guselkumab induction by weight and BMI in Crohn's · ECCO Congress 2026
 - **[Siddharth Singh](../../../../people/siddharth-singh.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed crohns-disease:name:singh|siddharth · 36 papers

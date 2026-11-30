@@ -27,6 +27,12 @@ affiliations:
 - text: Department of Gastroenterology and Endoscopy, IRCCS Ospedale San Raffaele and University Vita-Salute San Raffaele, Milan, Italy.
   as_of: '2026'
   source: pubmed
+- text: IRCCS San Raffaele
+  as_of: '2025'
+  source: clinicaltrials
+- text: IBD Center, Humanitas Research Hospital, Rozzano (MI) ITALY
+  as_of: '2015'
+  source: clinicaltrials
 records:
 - source: pubmed
   id: crohns-disease:name:danese|silvio
@@ -82,6 +88,24 @@ records:
   papers: 36
   pmids: 42864953 42570330 42463238 42112567 41986154 41849243 41689189 41677183 41274280 41264726 41206929 40973472 40920341 40692351 40668079 40417999 40355364 40300779 40243842 40237360
   year: '2026'
+- source: clinicaltrials
+  id: NCT06833021
+  role: STUDY_DIRECTOR
+  covers: therapeutic-areas/immunology/gastroenterology/crohns-disease
+  year: '2025'
+  url: https://clinicaltrials.gov/study/NCT06833021
+- source: clinicaltrials
+  id: NCT01541579
+  role: PRINCIPAL_INVESTIGATOR
+  covers: therapeutic-areas/immunology/gastroenterology/crohns-disease
+  year: '2012'
+  url: https://clinicaltrials.gov/study/NCT01541579
+- source: clinicaltrials
+  id: NCT06720961
+  role: PRINCIPAL_INVESTIGATOR
+  covers: therapeutic-areas/immunology/gastroenterology/crohns-disease
+  year: '2025'
+  url: https://clinicaltrials.gov/study/NCT06720961
 orcid: 0000-0001-7341-1351
 ---
 
@@ -89,15 +113,15 @@ orcid: 0000-0001-7341-1351
 
 **Path:** [All experts](../EXPERTS.md) / Silvio Danese
 
-**10 sources · last seen 2026**
+**13 sources · last seen 2026**
 ### Expertise
 - [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md) (8)
-- [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md) (3)
+- [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md) (6)
 - [Guselkumab](../tree/therapeutic-areas/immunology/mechanisms/il-23-pathway/guselkumab.md) (2)
 ### Evidence
 - [ECCO Congress 2026](../tree/evidence/conferences/ecco-2026.md) — first author, ASTRO, subcutaneous guselkumab in UC, week 48
 - [ECCO Congress 2026](../tree/evidence/conferences/ecco-2026.md) — first author, GALAXI 2 & 3, extraintestinal manifestations in Crohn's
-### Data records (9)
+### Data records (12)
 - PubMed crohns-disease:name:danese|silvio — 62 papers · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 - PubMed crohns-disease:orcid:0000-0001-7341-1351 — 39 papers · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 - ClinicalTrials.gov [NCT01520324](https://clinicaltrials.gov/study/NCT01520324) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
@@ -107,8 +131,13 @@ orcid: 0000-0001-7341-1351
 - ClinicalTrials.gov [NCT02493712](https://clinicaltrials.gov/study/NCT02493712) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 - PubMed ulcerative-colitis:name:danese|silvio — 43 papers · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 - PubMed ulcerative-colitis:orcid:0000-0001-7341-1351 — 36 papers · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
+- ClinicalTrials.gov [NCT06833021](https://clinicaltrials.gov/study/NCT06833021) — STUDY_DIRECTOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
+- ClinicalTrials.gov [NCT01541579](https://clinicaltrials.gov/study/NCT01541579) — PRINCIPAL_INVESTIGATOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
+- ClinicalTrials.gov [NCT06720961](https://clinicaltrials.gov/study/NCT06720961) — PRINCIPAL_INVESTIGATOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 ### Affiliations
 - Gastroenterology and Endoscopy, IRCCS Hospital San Raffaele and University Vita-Salute San Raffaele, Milan, Italy. (2026)
 - Gastroenterology and Endoscopy Unit, IRCCS Ospedale San Raffaele, Milan 20132, Italy. (2026)
 - Humanitas Hospital, Italy (2012)
 - Department of Gastroenterology and Endoscopy, IRCCS Ospedale San Raffaele and University Vita-Salute San Raffaele, Milan, Italy. (2026)
+- IRCCS San Raffaele (2025)
+- IBD Center, Humanitas Research Hospital, Rozzano (MI) ITALY (2015)

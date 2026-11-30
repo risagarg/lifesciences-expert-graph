@@ -9,6 +9,9 @@ affiliations:
 - text: HHSC/McMaster
   as_of: '2022'
   source: clinicaltrials
+- text: Hamilton HSC
+  as_of: '2016'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01545908
@@ -51,3 +54,4 @@ records:
 ### Affiliations
 - Hamilton Health Sciences, McMaster University (2012)
 - HHSC/McMaster (2022)
+- Hamilton HSC (2016)

@@ -9,6 +9,9 @@ affiliations:
 - text: 2ndAffiliated Hospital, School of Medicine, Zhejiang University, China
   as_of: '2021'
   source: clinicaltrials
+- text: 2nd Affiliated Hospital, School of Medicine, Zhejiang University,China
+  as_of: '2021'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT05387031
@@ -65,3 +68,4 @@ records:
 ### Affiliations
 - Center of IBD, the Second Affiliated Hospital, Zhejiang University School of Medicine (2024)
 - 2ndAffiliated Hospital, School of Medicine, Zhejiang University, China (2021)
+- 2nd Affiliated Hospital, School of Medicine, Zhejiang University,China (2021)

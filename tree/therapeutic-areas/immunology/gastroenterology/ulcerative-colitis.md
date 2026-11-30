@@ -12,15 +12,10 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Digestive Disease Week (DDW) 2025](../../../evidence/conferences/ddw-2025.md)
 - ← covers · [ECCO Congress 2026](../../../evidence/conferences/ecco-2026.md)
-### Experts on Ulcerative colitis (48)
+### Experts on Ulcerative colitis (50)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
-- **[Siew Chien Ng](../../../../people/siew-chien-ng.md)** (13 sources · last seen 2022 · auto, not reviewed)
-  - ClinicalTrials.gov NCT02537210 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02469103 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT04014413 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT03122613 · PRINCIPAL_INVESTIGATOR
-- **[Silvio Danese](../../../../people/silvio-danese.md)** (10 sources · last seen 2026)
+- **[Silvio Danese](../../../../people/silvio-danese.md)** (13 sources · last seen 2026)
   - first author, ASTRO, subcutaneous guselkumab in UC, week 48 · ECCO Congress 2026
   - ClinicalTrials.gov NCT01520324 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01482884 · PRINCIPAL_INVESTIGATOR
@@ -29,6 +24,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT02493712 · PRINCIPAL_INVESTIGATOR
   - PubMed ulcerative-colitis:name:danese|silvio · 43 papers
   - PubMed ulcerative-colitis:orcid:0000-0001-7341-1351 · 36 papers
+- **[Siew Chien Ng](../../../../people/siew-chien-ng.md)** (13 sources · last seen 2022 · auto, not reviewed)
+  - ClinicalTrials.gov NCT02537210 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02469103 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04014413 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03122613 · PRINCIPAL_INVESTIGATOR
 - **[Marc Ferrante](../../../../people/marc-ferrante.md)** (9 sources · last seen 2026)
   - ClinicalTrials.gov NCT02914717 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03142113 · PRINCIPAL_INVESTIGATOR
@@ -82,6 +82,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Harry SOKOL](../../../../people/harry-sokol.md)** (6 sources · last seen 2026 · auto, not reviewed)
   - ClinicalTrials.gov NCT05202990 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT03483246 · PRINCIPAL_INVESTIGATOR
+- **[Lee Denson](../../../../people/lee-denson.md)** (6 sources · last seen 2023 · auto, not reviewed)
+  - ClinicalTrials.gov NCT01536535 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00895336 · PRINCIPAL_INVESTIGATOR
 - **[Pia Munkholm](../../../../people/pia-munkholm.md)** (5 sources · last seen 2019 · auto, not reviewed)
   - ClinicalTrials.gov NCT01860651 · STUDY_CHAIR
   - ClinicalTrials.gov NCT03604536 · STUDY_DIRECTOR
@@ -149,6 +152,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04030676 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02367326 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03724929 · PRINCIPAL_INVESTIGATOR
+- **[Yanqing Li](../../../../people/yanqing-li.md)** (4 sources · last seen 2019 · auto, not reviewed)
+  - ClinicalTrials.gov NCT03788824 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00883077 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT04131530 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02852850 · STUDY_DIRECTOR
 - **[Remo Panaccione](../../../../people/remo-panaccione.md)** (3 sources · last seen 2026)
   - PubMed ulcerative-colitis:name:panaccione|remo · 23 papers
 - **[Alessandro Armuzzi](../../../../people/alessandro-armuzzi.md)** (2 sources · last seen 2026 · auto, not reviewed)

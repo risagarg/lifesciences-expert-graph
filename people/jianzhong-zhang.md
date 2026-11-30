@@ -6,6 +6,9 @@ affiliations:
 - text: Peking University People's Hospital
   as_of: '2019'
   source: clinicaltrials
+- text: Study Official is required by the WHO and ICMJE.
+  as_of: '2025'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04173637
@@ -139,3 +142,4 @@ records:
 - ClinicalTrials.gov [NCT06477835](https://clinicaltrials.gov/study/NCT06477835) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 ### Affiliations
 - Peking University People's Hospital (2019)
+- Study Official is required by the WHO and ICMJE. (2025)

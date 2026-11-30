@@ -37,7 +37,7 @@ summary: The most common form of psoriasis. All the approved drugs in the tree a
 - ← indicated for · [Deucravacitinib](../../mechanisms/tyk2-inhibitors/deucravacitinib.md)
 - ← in development for · [Envudeucitinib](../../mechanisms/tyk2-inhibitors/envudeucitinib.md)
 - ← in development for · [Zasocitinib](../../mechanisms/tyk2-inhibitors/zasocitinib.md)
-### Experts on Plaque psoriasis (125)
+### Experts on Plaque psoriasis (127)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -289,6 +289,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Matthew Kiselica](../../../../../people/matthew-kiselica.md)** (2 sources · last seen 2020)
   - guideline co-author, author 16 · AAD-NPF psoriasis guidelines - biologics (2019)
   - guideline co-author, author 12 · AAD-NPF psoriasis guidelines - systemic nonbiologic therapies (2020)
+- **[Michael David](../../../../../people/michael-david.md)** (2 sources · last seen 2018 · auto, not reviewed)
+  - ClinicalTrials.gov NCT00428974 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03168256 · PRINCIPAL_INVESTIGATOR
 - **[Nehal N. Mehta](../../../../../people/nehal-n-mehta.md)** (2 sources · last seen 2020)
   - guideline co-author, author 23 · AAD-NPF psoriasis guidelines - biologics (2019)
   - guideline co-author, author 20 · AAD-NPF psoriasis guidelines - systemic nonbiologic therapies (2020)
@@ -368,6 +371,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - Medicare Part D 2013:1619930682:plaque-psoriasis · 254 claims
 - **[Kevin Gaffney](../../../../../people/kevin-gaffney.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $263 (2025))
   - Medicare Part D 2013:1194740449:plaque-psoriasis · 124 claims
+- **[Lone Skov](../../../../../people/lone-skov.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed plaque-psoriasis:orcid:0000-0002-4784-9680 · 22 papers
 - **[M. Miller-Kassamali](../../../../../people/m-miller-kassamali.md)** (1 source · last seen 2025 · name unconfirmed)
   - trial publication author, author 10 · ICONIC-LEAD (icotrokinra, phase 3)
 - **[Marek Stawiski](../../../../../people/marek-stawiski.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $1,956 (2025))

@@ -9,6 +9,9 @@ affiliations:
 - text: New York Obesity Nutrition Research Center
   as_of: '2010'
   source: clinicaltrials
+- text: Columbia University
+  as_of: '2014'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02347007
@@ -114,3 +117,4 @@ records:
 ### Affiliations
 - College of Physicians & Surgeons, Columbia University (2014)
 - New York Obesity Nutrition Research Center (2010)
+- Columbia University (2014)

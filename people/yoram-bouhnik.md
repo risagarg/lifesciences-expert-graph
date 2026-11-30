@@ -9,6 +9,9 @@ affiliations:
 - text: Paris IBD Center
   as_of: '2024'
   source: clinicaltrials
+- text: Hôpital Beaujon, Clichy
+  as_of: '2012'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02856763
@@ -58,3 +61,4 @@ records:
 ### Affiliations
 - Groupe d'Etude Therapeutique des Affections Inflammatoires Digestives (2013)
 - Paris IBD Center (2024)
+- Hôpital Beaujon, Clichy (2012)

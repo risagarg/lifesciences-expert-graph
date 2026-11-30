@@ -12,6 +12,9 @@ affiliations:
 - text: Department of Dermatology, Oregon Health & Science University, Portland, Oregon, USA.
   as_of: '2026'
   source: pubmed
+- text: Oregon Health and Science University
+  as_of: '2018'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01291940
@@ -142,3 +145,4 @@ payments:
 - Oregon Health & Science University, Department of Dermatology (2011)
 - From the, Oregon Health & Science University, Portland, OR, USA. (2026)
 - Department of Dermatology, Oregon Health & Science University, Portland, Oregon, USA. (2026)
+- Oregon Health and Science University (2018)

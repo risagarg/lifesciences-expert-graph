@@ -23,7 +23,7 @@ sources:
 ### Experts on Guselkumab (19)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
-- **[Silvio Danese](../../../../../people/silvio-danese.md)** (10 sources · last seen 2026)
+- **[Silvio Danese](../../../../../people/silvio-danese.md)** (13 sources · last seen 2026)
   - first author, ASTRO, subcutaneous guselkumab in UC, week 48 · ECCO Congress 2026
   - first author, GALAXI 2 & 3, extraintestinal manifestations in Crohn's · ECCO Congress 2026
 - **[Geert R. D'Haens](../../../../../people/geert-r-dhaens.md)** (9 sources · last seen 2026)
@@ -36,6 +36,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - first author, QUASAR, predictors of endoscopic remission with guselkumab in UC · ECCO Congress 2026
 - **[Axel Dignass](../../../../../people/axel-dignass.md)** (6 sources · last seen 2026)
   - first author, QUASAR, early symptom improvement with IV guselkumab in UC · ECCO Congress 2026
+- **[Parakkal Deepak](../../../../../people/parakkal-deepak.md)** (5 sources · last seen 2026 · industry-paid $121,668 (2025))
+  - first author, GALAXI and GRAVITI, guselkumab induction by weight and BMI in Crohn's · ECCO Congress 2026
 - **[Laurent Peyrin-Biroulet](../../../../../people/laurent-peyrin-biroulet.md)** (4 sources · last seen 2026)
   - first author, QUASAR long-term extension, guselkumab in UC through week 140 · ECCO Congress 2026
   - first author, guselkumab IV or SC induction pharmacokinetics in UC · ECCO Congress 2026
@@ -61,8 +63,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - first author, GALAXI 2/3, guselkumab steroid-sparing through week 48 · Digestive Disease Week (DDW) 2025
 - **[Millie D. Long](../../../../../people/millie-d-long.md)** (1 source · last seen 2025)
   - first author, ASTRO, subcutaneous guselkumab induction in UC · Digestive Disease Week (DDW) 2025
-- **[Parakkal Deepak](../../../../../people/parakkal-deepak.md)** (1 source · last seen 2026 · industry-paid $121,668 (2025))
-  - first author, GALAXI and GRAVITI, guselkumab induction by weight and BMI in Crohn's · ECCO Congress 2026
 - **[Uma Mahadevan](../../../../../people/uma-mahadevan.md)** (1 source · last seen 2026 · industry-paid $108,932 (2025))
   - first author, pregnancy outcomes with guselkumab exposure · ECCO Congress 2026
 ### Sources

@@ -9,8 +9,8 @@ summary: Inflammatory bowel disease.
 
 **Path:** [Healthcare & Life Sciences](../../../README.md) / [Therapeutic areas](../../README.md) / [Immunology & inflammation](../README.md) / Gastroenterology
 ### Contents (2)
-- [Crohn's disease](crohns-disease.md) *(stub)* · 50 experts — Not built out yet.
-- [Ulcerative colitis](ulcerative-colitis.md) *(stub)* · 48 experts — Not built out yet.
+- [Crohn's disease](crohns-disease.md) *(stub)* · 51 experts — Not built out yet.
+- [Ulcerative colitis](ulcerative-colitis.md) *(stub)* · 50 experts — Not built out yet.
 ### Connections
 - ← covers · [FDA Gastrointestinal Drugs Advisory Committee (roster)](../../../evidence/advisory-committees/fda-gidac-roster.md)
 ### Experts on Gastroenterology (24)
@@ -64,7 +64,7 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - Medicare Part D 2013:1316022122:ibd-prescribers · 69 claims
 - **[Wallace V. Crandall](../../../../people/wallace-v-crandall.md)** (1 source · last seen 2025 · industry)
   - advisory committee member, pediatric gastroenterology and late-phase drug development; term to 2027-10-31 · FDA Gastrointestinal Drugs Advisory Committee (roster)
-### Experts in sub-branches (75)
-[Siew Chien Ng](../../../../people/siew-chien-ng.md) (13), [Silvio Danese](../../../../people/silvio-danese.md) (11), [Amy Lightner](../../../../people/amy-lightner.md) (9), [Geert R. D'Haens](../../../../people/geert-r-dhaens.md) (9), [Marc Ferrante](../../../../people/marc-ferrante.md) (9), [Dan Turner](../../../../people/dan-turner.md) (8), [Arie Levine](../../../../people/arie-levine.md) (7), [Brian Bressler](../../../../people/brian-bressler.md) (7), [Brian G Feagan](../../../../people/brian-g-feagan.md) (7), [Bruce E. Sands](../../../../people/bruce-e-sands.md) (7), [David T. Rubin](../../../../people/david-t-rubin.md) (7), [Iris Dotan](../../../../people/iris-dotan.md) (7), [James D Lewis](../../../../people/james-d-lewis.md) (7), [Axel Dignass](../../../../people/axel-dignass.md) (6), [Harry SOKOL](../../../../people/harry-sokol.md) (6)
+### Experts in sub-branches (77)
+[Silvio Danese](../../../../people/silvio-danese.md) (14), [Siew Chien Ng](../../../../people/siew-chien-ng.md) (13), [Amy Lightner](../../../../people/amy-lightner.md) (9), [Geert R. D'Haens](../../../../people/geert-r-dhaens.md) (9), [Marc Ferrante](../../../../people/marc-ferrante.md) (9), [Dan Turner](../../../../people/dan-turner.md) (8), [Arie Levine](../../../../people/arie-levine.md) (7), [Brian Bressler](../../../../people/brian-bressler.md) (7), [Brian G Feagan](../../../../people/brian-g-feagan.md) (7), [Bruce E. Sands](../../../../people/bruce-e-sands.md) (7), [David T. Rubin](../../../../people/david-t-rubin.md) (7), [Iris Dotan](../../../../people/iris-dotan.md) (7), [James D Lewis](../../../../people/james-d-lewis.md) (7), [Axel Dignass](../../../../people/axel-dignass.md) (6), [Harry SOKOL](../../../../people/harry-sokol.md) (6)
 
-Numbers are evidence items in this branch. …and 60 more. Open a sub-branch to see why each person is listed, or see [all experts](../../../../EXPERTS.md).
+Numbers are evidence items in this branch. …and 62 more. Open a sub-branch to see why each person is listed, or see [all experts](../../../../EXPERTS.md).

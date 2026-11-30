@@ -9,6 +9,9 @@ affiliations:
 - text: Psoriasis Treatment Center of Central New Jersey
   as_of: '2008'
   source: clinicaltrials
+- text: dreamacres1@aol.com
+  as_of: '2018'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01982552
@@ -105,3 +108,4 @@ payments:
 ### Affiliations
 - Psoriasis Treatment Center of Central New Jersey, East Windsor, NJ (2013)
 - Psoriasis Treatment Center of Central New Jersey (2008)
+- dreamacres1@aol.com (2018)

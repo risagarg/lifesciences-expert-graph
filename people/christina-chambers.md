@@ -6,6 +6,9 @@ affiliations:
 - text: UCSD
   as_of: '2014'
   source: clinicaltrials
+- text: University of California, San Diego
+  as_of: '2013'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02775500
@@ -57,3 +60,4 @@ payments:
 - **Industry payments 2025:** none reported in [CMS Open Payments](https://openpaymentsdata.cms.gov/)
 ### Affiliations
 - UCSD (2014)
+- University of California, San Diego (2013)

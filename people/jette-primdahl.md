@@ -6,6 +6,9 @@ affiliations:
 - text: University of Southern Denmark
   as_of: '2024'
   source: clinicaltrials
+- text: The Danish Center for Expertise in Rheumatology
+  as_of: '2024'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06583980
@@ -33,3 +36,4 @@ records:
 - ClinicalTrials.gov [NCT06666452](https://clinicaltrials.gov/study/NCT06666452) — STUDY_DIRECTOR · [Psoriatic arthritis](../tree/therapeutic-areas/immunology/rheumatology/psoriatic-arthritis.md)
 ### Affiliations
 - University of Southern Denmark (2024)
+- The Danish Center for Expertise in Rheumatology (2024)

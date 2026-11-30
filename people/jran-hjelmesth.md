@@ -9,6 +9,9 @@ affiliations:
 - text: Vestfold Hospital Trust/The Hospital of Vestfold
   as_of: '2009'
   source: clinicaltrials
+- text: The Hospital of Vestfold
+  as_of: '2022'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00273104
@@ -107,3 +110,4 @@ records:
 ### Affiliations
 - Hospital of Vestfold (2005)
 - Vestfold Hospital Trust/The Hospital of Vestfold (2009)
+- The Hospital of Vestfold (2022)

@@ -11,7 +11,7 @@ summary: Not built out yet.
 **Path:** [Healthcare & Life Sciences](../../../README.md) / [Therapeutic areas](../../README.md) / [Immunology & inflammation](../README.md) / [Rheumatology](README.md) / Rheumatoid arthritis
 ### Connections
 - ← covers · [ACR Convergence 2025](../../../evidence/conferences/acr-convergence-2025.md)
-### Experts on Rheumatoid arthritis (66)
+### Experts on Rheumatoid arthritis (71)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Boehringer Ingelheim](../../../../people/boehringer-ingelheim.md)** (17 sources · last seen 2016 · auto, not reviewed)
@@ -126,6 +126,16 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT07363980 · STUDY_CHAIR
   - ClinicalTrials.gov NCT04004429 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04645381 · STUDY_DIRECTOR
+- **[Gertjan Wolbink](../../../../people/gertjan-wolbink.md)** (4 sources · last seen 2020 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04194827 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04251741 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03895879 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04222920 · PRINCIPAL_INVESTIGATOR
+- **[Hubert MAROTTE](../../../../people/hubert-marotte.md)** (4 sources · last seen 2021 · auto, not reviewed)
+  - ClinicalTrials.gov NCT03445871 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04470453 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04749160 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02675218 · PRINCIPAL_INVESTIGATOR
 - **[Jacques Morel](../../../../people/jacques-morel.md)** (4 sources · last seen 2020 · auto, not reviewed)
   - ClinicalTrials.gov NCT01642706 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04655612 · STUDY_DIRECTOR
@@ -166,6 +176,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04691505 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04529876 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04529863 · PRINCIPAL_INVESTIGATOR
+- **[Tore K Kvien](../../../../people/tore-k-kvien.md)** (4 sources · last seen 2017 · auto, not reviewed)
+  - ClinicalTrials.gov NCT01881308 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT01205854 · STUDY_DIRECTOR
 - **[Ara Dikranian](../../../../people/ara-dikranian.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $365,575 (2025))
   - Medicare Part D 2013:1609962026:rheumatoid-arthritis · 350 claims
 - **[Brent Flickinger](../../../../people/brent-flickinger.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $3,607 (2025))
@@ -184,6 +197,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed rheumatoid-arthritis:name:sparks|jeffrey a · 14 papers
 - **[Jian Liu](../../../../people/jian-liu.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed rheumatoid-arthritis:name:liu|jian · 18 papers
+- **[Jing Wang](../../../../people/jing-wang.md)** (1 source · last seen 2027 · auto, not reviewed)
+  - PubMed rheumatoid-arthritis:name:wang|jing · 14 papers
 - **[Jing Zhang](../../../../people/jing-zhang.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed rheumatoid-arthritis:name:zhang|jing · 16 papers
 - **[Jonathan Graf](../../../../people/jonathan-graf.md)** (1 source · last seen 2025 · industry-paid $153 (2025))
@@ -232,6 +247,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed rheumatoid-arthritis:name:takeuchi|tsutomu · 18 papers
 - **[Wei Liu](../../../../people/wei-liu.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed rheumatoid-arthritis:name:liu|wei · 15 papers
+- **[Wei Wei](../../../../people/wei-wei.md)** (1 source · last seen 2026 · auto, not reviewed · industry-paid $208 (2025))
+  - PubMed rheumatoid-arthritis:name:wei|wei · 14 papers
 - **[Xin Li](../../../../people/xin-li.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed rheumatoid-arthritis:name:li|xin · 14 papers
 - **[Ya Ju Chang](../../../../people/ya-ju-chang.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $4,456 (2025))

@@ -6,6 +6,9 @@ affiliations:
 - text: Florida Acadecmic Dermatology Center
   as_of: '2005'
   source: clinicaltrials
+- text: Florida Academic Dermatology Centers
+  as_of: '2007'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00795574
@@ -89,3 +92,4 @@ payments:
 - **Industry payments 2025:** $336,884 from 25 companies. Top: ABBVIE INC. $69,797 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Travel and Lodging); UCB, Inc. $45,866 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Food and Beverage); Janssen Biotech, Inc. $31,977 (Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program, Food and Beverage). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Florida Acadecmic Dermatology Center (2005)
+- Florida Academic Dermatology Centers (2007)

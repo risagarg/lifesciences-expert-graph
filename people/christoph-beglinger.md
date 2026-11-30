@@ -9,6 +9,9 @@ affiliations:
 - text: St. Claraspital klinische Forschungsabteilung
   as_of: '2017'
   source: clinicaltrials
+- text: Division of Gastroenterology and Hepatology, University Hospital Basel
+  as_of: '2009'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02563847
@@ -142,3 +145,4 @@ records:
 ### Affiliations
 - University Hospital, Basel, Switzerland (2014)
 - St. Claraspital klinische Forschungsabteilung (2017)
+- Division of Gastroenterology and Hepatology, University Hospital Basel (2009)

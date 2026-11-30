@@ -9,6 +9,9 @@ affiliations:
 - text: Centre de Pharmacologie Clinique Appliquée à la Dermatologie (CPCAD), Hôpital l'Archet 2, 06202 Nice Cedex 3, France
   as_of: '2011'
   source: clinicaltrials
+- text: Centre de harmacologie Clinique Appliquée à la Dermatologie (CPCAD), 06202 Nice Cedex 3, France
+  as_of: '2013'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01580488
@@ -65,3 +68,4 @@ records:
 ### Affiliations
 - Centre de Pharmacologie Clinique Appliquée à la Dermatologie (CPCAD), Hôpital l'Archet 2, 151 route Saint-Antoine de Ginestière 06202 Nice Cedex 3, France (2012)
 - Centre de Pharmacologie Clinique Appliquée à la Dermatologie (CPCAD), Hôpital l'Archet 2, 06202 Nice Cedex 3, France (2011)
+- Centre de harmacologie Clinique Appliquée à la Dermatologie (CPCAD), 06202 Nice Cedex 3, France (2013)

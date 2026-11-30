@@ -18,7 +18,7 @@ summary: Chronic weight management in adults with obesity, or overweight with a 
 - ← in development for · [Retatrutide](mechanisms/incretin-and-amylin/retatrutide.md)
 - ← indicated for · [Semaglutide](mechanisms/incretin-and-amylin/semaglutide.md)
 - ← indicated for · [Tirzepatide](mechanisms/incretin-and-amylin/tirzepatide.md)
-### Experts on Obesity (50)
+### Experts on Obesity (51)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Samuel Klein](../../../people/samuel-klein.md)** (28 sources · last seen 2025 · auto, not reviewed)
@@ -378,6 +378,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
   - poster presenter, SURMOUNT-5 post hoc, weight reduction and weight cycling · ObesityWeek 2025
   - PubMed obesity:name:horn|deborah b · 10 papers
+- **[Ania Jastreboff](../../../people/ania-jastreboff.md)** (2 sources · last seen 2026 · industry-paid $146,537 (2025))
+  - presenter, TRIUMPH-1, retatrutide in obesity (lead investigator) · ADA Scientific Sessions 2026
+  - PubMed obesity:orcid:0000-0003-1446-0991 · 8 papers
 - **[Carel W Le Roux](../../../people/carel-w-le-roux.md)** (2 sources · last seen 2026 · auto, not reviewed)
   - PubMed obesity:orcid:0000-0001-5521-5445 · 17 papers
   - PubMed obesity:name:le roux|carel w · 15 papers
@@ -399,8 +402,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed obesity:name:kelly|aaron s · 13 papers
 - **[Adam Stefanski](../../../people/adam-stefanski.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed obesity:name:stefanski|adam · 13 papers
-- **[Ania Jastreboff](../../../people/ania-jastreboff.md)** (1 source · last seen 2026 · industry-paid $146,537 (2025))
-  - presenter, TRIUMPH-1, retatrutide in obesity (lead investigator) · ADA Scientific Sessions 2026
 - **[Ariana Chao](../../../people/ariana-chao.md)** (1 source · last seen 2025)
   - poster presenter, SURMOUNT-2, physical function and inflammatory biomarkers with tirzepatide · ObesityWeek 2025
 - **[Clare J Lee](../../../people/clare-j-lee.md)** (1 source · last seen 2026 · auto, not reviewed)
@@ -413,6 +414,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - President and CEO, Obesity Action Coalition, quoted on orforglipron's approval, April 2026 · Patient organization leaders
 - **[Julia P Dunn](../../../people/julia-p-dunn.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed obesity:name:dunn|julia p · 9 papers
+- **[Lee M Kaplan](../../../people/lee-m-kaplan.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed obesity:name:kaplan|lee m · 8 papers
 - **[Liana Billings](../../../people/liana-billings.md)** (1 source · last seen 2025 · industry-paid $45,071 (2025))
   - speaker, Lilly corporate session: eloralintide phase 2 in obesity · ObesityWeek 2025
 - **[Linong Ji](../../../people/linong-ji.md)** (1 source · last seen 2026 · auto, not reviewed)

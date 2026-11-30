@@ -6,6 +6,9 @@ affiliations:
 - text: Hanyang University Hospital for Rheumatic Diseases
   as_of: '2015'
   source: clinicaltrials
+- text: Hanyang University
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02602704
@@ -54,3 +57,4 @@ records:
 - ClinicalTrials.gov [NCT03099525](https://clinicaltrials.gov/study/NCT03099525) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Hanyang University Hospital for Rheumatic Diseases (2015)
+- Hanyang University (2020)

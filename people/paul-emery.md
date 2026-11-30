@@ -6,6 +6,9 @@ affiliations:
 - text: University of Leeds
   as_of: '2006'
   source: clinicaltrials
+- text: Institute of Rheumatic & Musculoskeletal Medicine, Chapel Allerton Hospital
+  as_of: '2019'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01303874
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT03813771](https://clinicaltrials.gov/study/NCT03813771) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - University of Leeds (2006)
+- Institute of Rheumatic & Musculoskeletal Medicine, Chapel Allerton Hospital (2019)

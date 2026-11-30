@@ -9,6 +9,9 @@ affiliations:
 - text: Dept of Dermatology, NTUH
   as_of: '2012'
   source: clinicaltrials
+- text: Department of Dermatology, National Taiwan University Hospital
+  as_of: '2005'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06397911
@@ -51,3 +54,4 @@ records:
 ### Affiliations
 - National Taiwan University Hospital (2024)
 - Dept of Dermatology, NTUH (2012)
+- Department of Dermatology, National Taiwan University Hospital (2005)

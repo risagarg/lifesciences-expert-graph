@@ -13,7 +13,7 @@ summary: Not built out yet.
 - ← covers · [Fall Clinical Dermatology Conference 2025](../../../evidence/conferences/fall-clinical-dermatology-2025.md)
 - ← covers · [Maui Derm Hawaii 2026](../../../evidence/conferences/maui-derm-2026.md)
 - ← covers · [Winter Clinical Dermatology Conference Hawaii 2026](../../../evidence/conferences/winter-clinical-hawaii-2026.md)
-### Experts on Atopic dermatitis (57)
+### Experts on Atopic dermatitis (61)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -154,10 +154,22 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01494142 · STUDY_CHAIR
 - **[Kenneth B. Gordon](../../../../people/kenneth-b-gordon.md)** (4 sources · last seen 2026 · industry-paid $84,072 (2025))
   - presenter, IEC-IPC symposium: eczematous reactions to psoriasis treatments, clinical approach · AAD Annual Meeting 2026
+- **[Gerhard Jahreis](../../../../people/gerhard-jahreis.md)** (3 sources · last seen 2011 · auto, not reviewed)
+  - ClinicalTrials.gov NCT00753805 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00550472 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01326520 · PRINCIPAL_INVESTIGATOR
 - **[Gil Yosipovitch](../../../../people/gil-yosipovitch.md)** (3 sources · last seen 2007 · auto, not reviewed · industry-paid $178,485 (2025))
   - ClinicalTrials.gov NCT00691366 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00696397 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00660127 · PRINCIPAL_INVESTIGATOR
+- **[James Lee](../../../../people/james-lee.md)** (3 sources · last seen 2018 · auto, not reviewed)
+  - ClinicalTrials.gov NCT03415282 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT03394677 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT02950922 · STUDY_CHAIR
+- **[Jeanne D Johansen](../../../../people/jeanne-d-johansen.md)** (3 sources · last seen 2021 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04790799 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT01482663 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT04438330 · STUDY_DIRECTOR
 - **[Jochen M Schmitt](../../../../people/jochen-m-schmitt.md)** (3 sources · last seen 2021 · auto, not reviewed)
   - ClinicalTrials.gov NCT00445081 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06937788 · PRINCIPAL_INVESTIGATOR
@@ -170,6 +182,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT03898427 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03873220 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05200403 · PRINCIPAL_INVESTIGATOR
+- **[Lily Jiang](../../../../people/lily-jiang.md)** (3 sources · last seen 2018 · auto, not reviewed)
+  - ClinicalTrials.gov NCT02691507 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03673059 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03719742 · PRINCIPAL_INVESTIGATOR
 - **[Michael J Cork](../../../../people/michael-j-cork.md)** (3 sources · last seen 2024 · auto, not reviewed)
   - ClinicalTrials.gov NCT04295824 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04194814 · PRINCIPAL_INVESTIGATOR

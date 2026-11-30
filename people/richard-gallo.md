@@ -6,6 +6,9 @@ affiliations:
 - text: University of California, San Diego
   as_of: '2009'
   source: clinicaltrials
+- text: 'University of California, San Diego: Dermatology Clinical Trials Unit'
+  as_of: '2025'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00822276
@@ -105,3 +108,4 @@ payments:
 - **Industry payments 2025:** $5,631 from 1 company. Top: Journey Medical Corporation $5,631 (Consulting Fee, Travel and Lodging). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - University of California, San Diego (2009)
+- University of California, San Diego: Dermatology Clinical Trials Unit (2025)

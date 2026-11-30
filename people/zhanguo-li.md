@@ -9,6 +9,9 @@ affiliations:
 - text: Peking University People's Hospital
   as_of: '2015'
   source: clinicaltrials
+- text: Department of Rheumatology and Immunology, Peking University People's Hospital
+  as_of: '2022'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT05605665
@@ -100,3 +103,4 @@ records:
 ### Affiliations
 - Peking university peoples hospital (2022)
 - Peking University People's Hospital (2015)
+- Department of Rheumatology and Immunology, Peking University People's Hospital (2022)

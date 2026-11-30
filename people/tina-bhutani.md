@@ -6,6 +6,9 @@ affiliations:
 - text: UCSF Clinical Fellow
   as_of: '2009'
   source: clinicaltrials
+- text: UCSF Department of Dermatology
+  as_of: '2010'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00990561
@@ -40,3 +43,4 @@ records:
 - ClinicalTrials.gov [NCT01012713](https://clinicaltrials.gov/study/NCT01012713) — STUDY_DIRECTOR · [Plaque psoriasis](../tree/therapeutic-areas/immunology/dermatology/psoriasis/plaque-psoriasis.md)
 ### Affiliations
 - UCSF Clinical Fellow (2009)
+- UCSF Department of Dermatology (2010)

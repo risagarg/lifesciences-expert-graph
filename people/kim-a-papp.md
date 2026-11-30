@@ -10,6 +10,9 @@ affiliations:
 - text: K. Papp Clinical Research Inc.
   as_of: '2007'
   source: clinicaltrials
+- text: Probity Medical Research
+  as_of: '2005'
+  source: clinicaltrials
 evidence:
 - node: evidence/trials/poetyk-pso-1
   role: trial publication author
@@ -60,3 +63,4 @@ records:
 ### Affiliations
 - K Papp Clinical Research and Probity Medical Research, Waterloo, Ontario, Canada (2023)
 - K. Papp Clinical Research Inc. (2007)
+- Probity Medical Research (2005)

@@ -9,7 +9,7 @@ summary: Immune-mediated skin disease. The most built-out area of the tree so fa
 
 **Path:** [Healthcare & Life Sciences](../../../../README.md) / [Therapeutic areas](../../../README.md) / [Immunology & inflammation](../../README.md) / [Dermatology](../README.md) / Psoriasis
 ### Contents (2)
-- [Plaque psoriasis](plaque-psoriasis.md) · 125 experts — The most common form of psoriasis. All the approved drugs in the tree are linked here. Older systemic drugs and phototherapy are not added yet.
+- [Plaque psoriasis](plaque-psoriasis.md) · 127 experts — The most common form of psoriasis. All the approved drugs in the tree are linked here. Older systemic drugs and phototherapy are not added yet.
 - [Generalized pustular psoriasis](generalized-pustular-psoriasis.md) *(stub)* — Rare, severe subtype. Drugs.com lists Spevigo (spesolimab) as approved for this indication rather than plaque psoriasis. Not yet built out.
 ### Connections
 - ← covers · [AAD Annual Meeting 2026](../../../../evidence/conferences/aad-annual-meeting-2026.md)
@@ -71,7 +71,7 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - speaker, NPF remission criteria and biologic strategies in psoriasis · Winter Clinical Dermatology Conference Hawaii 2026
 - **[Yael Anne Leshem](../../../../../people/yael-anne-leshem.md)** (1 source · last seen 2026)
   - presenter, IEC-IPC symposium: psoriasiform reactions to atopic dermatitis and prurigo nodularis treatments, clinical approach · AAD Annual Meeting 2026
-### Experts in sub-branches (118)
+### Experts in sub-branches (120)
 [Robert Bissonnette](../../../../../people/r-bissonnette.md) (15), [Boehringer Ingelheim](../../../../../people/boehringer-ingelheim.md) (9), [Jianzhong Zhang](../../../../../people/jianzhong-zhang.md) (7), [Catherine Queille-Roussel](../../../../../people/catherine-queille-roussel.md) (6), [Jerry Bagel](../../../../../people/jerry-bagel.md) (5), [Kim A. Papp](../../../../../people/kim-a-papp.md) (5), [Jennifer Soung](../../../../../people/j-soung.md) (4), [Jia Zhou](../../../../../people/jia-zhou.md) (4), [John Koo](../../../../../people/john-koo.md) (4), [Leon H Kircik](../../../../../people/leon-h-kircik.md) (4), [Martin Kaul](../../../../../people/martin-kaul.md) (4), [Steven Feldman](../../../../../people/steven-feldman.md) (4), [Alice B. Gottlieb](../../../../../people/alice-b-gottlieb.md) (3), [Craig L. Leonardi](../../../../../people/craig-l-leonardi.md) (3), [Hongzhong Jin](../../../../../people/hongzhong-jin.md) (3)
 
-Numbers are evidence items in this branch. …and 103 more. Open a sub-branch to see why each person is listed, or see [all experts](../../../../../EXPERTS.md).
+Numbers are evidence items in this branch. …and 105 more. Open a sub-branch to see why each person is listed, or see [all experts](../../../../../EXPERTS.md).

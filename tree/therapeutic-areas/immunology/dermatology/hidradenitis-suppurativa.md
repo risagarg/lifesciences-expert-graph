@@ -12,7 +12,7 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Fall Clinical Dermatology Conference 2025](../../../evidence/conferences/fall-clinical-dermatology-2025.md)
 - ← covers · [Winter Clinical Dermatology Conference Hawaii 2026](../../../evidence/conferences/winter-clinical-hawaii-2026.md)
-### Experts on Hidradenitis suppurativa (37)
+### Experts on Hidradenitis suppurativa (38)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Mark Lebwohl](../../../../people/mark-lebwohl.md)** (11 sources · last seen 2026 · industry-paid $127,834 (2025))
@@ -116,6 +116,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed hidradenitis-suppurativa:orcid:0000-0002-5257-1142 · 26 papers
 - **[Joslyn S Kirby](../../../../people/joslyn-s-kirby.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed hidradenitis-suppurativa:name:kirby|joslyn s · 34 papers
+- **[Kelsey R van Straalen](../../../../people/kelsey-r-van-straalen.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed hidradenitis-suppurativa:name:van straalen|kelsey r · 27 papers
 - **[Michelle A Lowes](../../../../people/michelle-a-lowes.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed hidradenitis-suppurativa:name:lowes|michelle a · 28 papers
 - **[Robin Christensen](../../../../people/robin-christensen.md)** (1 source · last seen 2026 · auto, not reviewed)

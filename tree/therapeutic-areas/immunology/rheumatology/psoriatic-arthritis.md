@@ -13,7 +13,7 @@ summary: Shares many drugs with psoriasis, so the same experts often overlap. No
 - ← covers · [ACR Convergence 2025](../../../evidence/conferences/acr-convergence-2025.md)
 - ← covers · [EULAR Congress 2026](../../../evidence/conferences/eular-2026.md)
 - ← covers · [Maui Derm Hawaii 2026](../../../evidence/conferences/maui-derm-2026.md)
-### Experts on Psoriatic arthritis (44)
+### Experts on Psoriatic arthritis (45)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -71,6 +71,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Dafna D Gladman](../../../../people/dafna-d-gladman.md)** (4 sources · last seen 2026 · auto, not reviewed)
   - PubMed psoriatic-arthritis:orcid:0000-0002-9074-0592 · 78 papers
   - PubMed psoriatic-arthritis:name:gladman|dafna d · 38 papers
+- **[Tore K Kvien](../../../../people/tore-k-kvien.md)** (4 sources · last seen 2017 · auto, not reviewed)
+  - ClinicalTrials.gov NCT03074656 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT01581294 · PRINCIPAL_INVESTIGATOR
 - **[Kenneth B. Gordon](../../../../people/kenneth-b-gordon.md)** (4 sources · last seen 2026 · industry-paid $84,072 (2025))
   - panelist, Psoriasis Update 2026 (psoriasis and psoriatic arthritis) · Maui Derm Hawaii 2026
 - **[Christina Chambers](../../../../people/christina-chambers.md)** (3 sources · last seen 2014 · auto, not reviewed)
@@ -109,6 +112,9 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Eva Klingberg](../../../../people/eva-klingberg.md)** (2 sources · last seen 2020 · auto, not reviewed)
   - ClinicalTrials.gov NCT04190758 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02917434 · PRINCIPAL_INVESTIGATOR
+- **[Jeffrey R Curtis](../../../../people/jeffrey-r-curtis.md)** (2 sources · last seen 2021 · auto, not reviewed · industry-paid $49,770 (2025))
+  - ClinicalTrials.gov NCT02538341 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05080218 · PRINCIPAL_INVESTIGATOR
 - **[Jette Primdahl](../../../../people/jette-primdahl.md)** (2 sources · last seen 2024 · auto, not reviewed)
   - ClinicalTrials.gov NCT06583980 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06666452 · STUDY_DIRECTOR
@@ -127,9 +133,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Sibel Z Aydin](../../../../people/sibel-z-aydin.md)** (2 sources · last seen 2023 · auto, not reviewed)
   - ClinicalTrials.gov NCT06580886 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04587362 · PRINCIPAL_INVESTIGATOR
-- **[Tore K Kvien](../../../../people/tore-k-kvien.md)** (2 sources · last seen 2017 · auto, not reviewed)
-  - ClinicalTrials.gov NCT03074656 · STUDY_DIRECTOR
-  - ClinicalTrials.gov NCT01581294 · PRINCIPAL_INVESTIGATOR
 - **[E. James Song](../../../../people/e-james-song.md)** (2 sources · last seen 2026)
   - panelist, Psoriasis Update 2026 (psoriasis and psoriatic arthritis) · Maui Derm Hawaii 2026
 - **[Laure Gossec](../../../../people/laure-gossec.md)** (2 sources · last seen 2026 · auto, not reviewed)

@@ -6,6 +6,9 @@ affiliations:
 - text: University of Tennessee
   as_of: '2010'
   source: clinicaltrials
+- text: University of Tennessee, Knoxville
+  as_of: '2009'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01096719
@@ -117,3 +120,4 @@ records:
 - ClinicalTrials.gov [NCT05028205](https://clinicaltrials.gov/study/NCT05028205) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - University of Tennessee (2010)
+- University of Tennessee, Knoxville (2009)
