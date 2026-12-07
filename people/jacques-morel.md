@@ -9,6 +9,9 @@ affiliations:
 - text: CHRU de Montpellier
   as_of: '2016'
   source: clinicaltrials
+- text: UH MONTPELLIER
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01642706
@@ -51,3 +54,4 @@ records:
 ### Affiliations
 - University Hospital, Montpellier (2012)
 - CHRU de Montpellier (2016)
+- UH MONTPELLIER (2020)

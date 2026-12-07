@@ -6,6 +6,9 @@ affiliations:
 - text: University Medical Center Groningen
   as_of: '2012'
   source: clinicaltrials
+- text: University Medical Center Groningen, NL
+  as_of: '2015'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01704534
@@ -33,3 +36,4 @@ records:
 - ClinicalTrials.gov [NCT02421172](https://clinicaltrials.gov/study/NCT02421172) — PRINCIPAL_INVESTIGATOR · [Hidradenitis suppurativa](../tree/therapeutic-areas/immunology/dermatology/hidradenitis-suppurativa.md)
 ### Affiliations
 - University Medical Center Groningen (2012)
+- University Medical Center Groningen, NL (2015)

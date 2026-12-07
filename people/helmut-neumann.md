@@ -6,6 +6,9 @@ affiliations:
 - text: University of Erlangen-Nürnberg
   as_of: '2012'
   source: clinicaltrials
+- text: Department of Medicine I, University of Erlangen-Nuremberg, Germany
+  as_of: '2011'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01524120
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT01289366](https://clinicaltrials.gov/study/NCT01289366) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - University of Erlangen-Nürnberg (2012)
+- Department of Medicine I, University of Erlangen-Nuremberg, Germany (2011)

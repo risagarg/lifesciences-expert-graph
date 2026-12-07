@@ -6,6 +6,9 @@ affiliations:
 - text: Charite - Universitätsmedizin Berlin
   as_of: '2021'
   source: clinicaltrials
+- text: Study Principal Investigator
+  as_of: '2018'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04847011
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT03785197](https://clinicaltrials.gov/study/NCT03785197) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Charite - Universitätsmedizin Berlin (2021)
+- Study Principal Investigator (2018)

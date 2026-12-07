@@ -9,6 +9,9 @@ affiliations:
 - text: North Zealand University Hospital
   as_of: '2019'
   source: clinicaltrials
+- text: North Zealands University Hospital
+  as_of: '2019'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01860651
@@ -58,3 +61,4 @@ records:
 ### Affiliations
 - Department of Gastroenterology, Herlev Hospital (2013)
 - North Zealand University Hospital (2019)
+- North Zealands University Hospital (2019)

@@ -6,6 +6,9 @@ affiliations:
 - text: University Hospital, Clermont-Ferrand
   as_of: '2010'
   source: clinicaltrials
+- text: CHU Clermont-Ferrand (CRNH)
+  as_of: '2011'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01249326
@@ -96,3 +99,4 @@ records:
 - ClinicalTrials.gov [NCT05365685](https://clinicaltrials.gov/study/NCT05365685) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - University Hospital, Clermont-Ferrand (2010)
+- CHU Clermont-Ferrand (CRNH) (2011)

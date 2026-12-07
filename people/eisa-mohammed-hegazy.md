@@ -12,6 +12,9 @@ affiliations:
 - text: • Dermatology Venereology & Andrology Faculty of Medicine, South valley University.
   as_of: '2025'
   source: clinicaltrials
+- text: Dermatology,Venereology,and Andrology Department,Faculty of Medicine,South Valley University, Egypt
+  as_of: '2025'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06729463
@@ -62,3 +65,4 @@ records:
 - Dermatology, Venereology, and Andrology Department, Faculty of Medicine, South Valley University, Egypt (2024)
 - Dermatology, Venereology and Andrology. Qena Faculty of Medicine,South Valley University (2025)
 - • Dermatology Venereology & Andrology Faculty of Medicine, South valley University. (2025)
+- Dermatology,Venereology,and Andrology Department,Faculty of Medicine,South Valley University, Egypt (2025)

@@ -12,7 +12,7 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Digestive Disease Week (DDW) 2025](../../../evidence/conferences/ddw-2025.md)
 - ← covers · [ECCO Congress 2026](../../../evidence/conferences/ecco-2026.md)
-### Experts on Crohn's disease (51)
+### Experts on Crohn's disease (52)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Siew Chien Ng](../../../../people/siew-chien-ng.md)** (13 sources · last seen 2022 · auto, not reviewed)
@@ -32,6 +32,16 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT06833021 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT01541579 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06720961 · PRINCIPAL_INVESTIGATOR
+- **[Geert R. D'Haens](../../../../people/geert-r-dhaens.md)** (10 sources · last seen 2026)
+  - first author, GALAXI 2, GALAXI 3 and GRAVITI, guselkumab in Crohn's through week 96 · ECCO Congress 2026
+  - ClinicalTrials.gov NCT01442025 · STUDY_DIRECTOR
+  - ClinicalTrials.gov NCT02010762 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02646683 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02311660 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02951650 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00737932 · PRINCIPAL_INVESTIGATOR
+  - PubMed crohns-disease:name:d'haens|geert · 45 papers
+  - PubMed crohns-disease:name:d'haens|geert r · 27 papers
 - **[Amy Lightner](../../../../people/amy-lightner.md)** (9 sources · last seen 2022 · auto, not reviewed)
   - ClinicalTrials.gov NCT05407766 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05075811 · PRINCIPAL_INVESTIGATOR
@@ -42,23 +52,7 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04791878 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04519684 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04578392 · PRINCIPAL_INVESTIGATOR
-- **[Geert R. D'Haens](../../../../people/geert-r-dhaens.md)** (9 sources · last seen 2026)
-  - first author, GALAXI 2, GALAXI 3 and GRAVITI, guselkumab in Crohn's through week 96 · ECCO Congress 2026
-  - ClinicalTrials.gov NCT01442025 · STUDY_DIRECTOR
-  - ClinicalTrials.gov NCT02010762 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02646683 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02311660 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02951650 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT00737932 · PRINCIPAL_INVESTIGATOR
-  - PubMed crohns-disease:name:d'haens|geert · 45 papers
-- **[Marc Ferrante](../../../../people/marc-ferrante.md)** (9 sources · last seen 2026)
-  - first author, GALAXI 2 & 3, disease duration and guselkumab response in Crohn's · ECCO Congress 2026
-  - ClinicalTrials.gov NCT06338930 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT01541579 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT05944068 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02634060 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT05169593 · PRINCIPAL_INVESTIGATOR
-- **[Dan Turner](../../../../people/dan-turner.md)** (8 sources · last seen 2026)
+- **[Dan Turner](../../../../people/dan-turner.md)** (9 sources · last seen 2027)
   - first author, UNITI Jr, ustekinumab safety and efficacy in pediatric Crohn's · ECCO Congress 2026
   - ClinicalTrials.gov NCT02862132 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01881490 · PRINCIPAL_INVESTIGATOR
@@ -66,6 +60,14 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01802593 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT01596894 · STUDY_DIRECTOR
   - PubMed crohns-disease:name:turner|dan · 40 papers
+  - ClinicalTrials.gov NCT07967102 · PRINCIPAL_INVESTIGATOR
+- **[Marc Ferrante](../../../../people/marc-ferrante.md)** (9 sources · last seen 2026)
+  - first author, GALAXI 2 & 3, disease duration and guselkumab response in Crohn's · ECCO Congress 2026
+  - ClinicalTrials.gov NCT06338930 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01541579 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05944068 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02634060 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05169593 · PRINCIPAL_INVESTIGATOR
 - **[Arie Levine](../../../../people/arie-levine.md)** (7 sources · last seen 2021 · auto, not reviewed)
   - ClinicalTrials.gov NCT04186247 · STUDY_CHAIR
   - ClinicalTrials.gov NCT02269358 · STUDY_CHAIR
@@ -187,6 +189,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01593462 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04088773 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06533228 · PRINCIPAL_INVESTIGATOR
+- **[Maitreyi Raman](../../../../people/maitreyi-raman.md)** (4 sources · last seen 2022 · auto, not reviewed)
+  - ClinicalTrials.gov NCT02985489 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04596566 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04653259 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05230160 · PRINCIPAL_INVESTIGATOR
 - **[Michael Kamm](../../../../people/michael-kamm.md)** (4 sources · last seen 2018 · auto, not reviewed)
   - ClinicalTrials.gov NCT03222011 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03218202 · PRINCIPAL_INVESTIGATOR

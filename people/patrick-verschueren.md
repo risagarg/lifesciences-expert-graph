@@ -6,6 +6,9 @@ affiliations:
 - text: UZ Leuven
   as_of: '2018'
   source: clinicaltrials
+- text: University Hospitals KU Leuven
+  as_of: '2023'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03649061
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT05888181](https://clinicaltrials.gov/study/NCT05888181) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - UZ Leuven (2018)
+- University Hospitals KU Leuven (2023)

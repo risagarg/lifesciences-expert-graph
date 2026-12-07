@@ -6,6 +6,9 @@ affiliations:
 - text: Arthritis & Rheumatic Disease Specialties
   as_of: '2007'
   source: clinicaltrials
+- text: Arthritis & Rheumatic Disease Specialties Research
+  as_of: '2011'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00425932
@@ -76,3 +79,4 @@ payments:
 - **Industry payments 2025:** $237 from 3 companies. Top: GlaxoSmithKline, LLC. $192 (Food and Beverage); Amgen Inc. $27 (Food and Beverage); Fresenius Kabi USA, LLC $17 (Food and Beverage). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Arthritis & Rheumatic Disease Specialties (2007)
+- Arthritis & Rheumatic Disease Specialties Research (2011)

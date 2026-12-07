@@ -9,6 +9,9 @@ affiliations:
 - text: Gentofte Hospital
   as_of: '2020'
   source: clinicaltrials
+- text: Center for Clinical Metabolic Research
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04315350
@@ -93,3 +96,4 @@ records:
 ### Affiliations
 - Gentofte university hospital, Hellerup, Denmark (2019)
 - Gentofte Hospital (2020)
+- Center for Clinical Metabolic Research (2020)

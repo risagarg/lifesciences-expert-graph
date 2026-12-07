@@ -13,7 +13,7 @@ summary: Not built out yet.
 - ← covers · [Fall Clinical Dermatology Conference 2025](../../../evidence/conferences/fall-clinical-dermatology-2025.md)
 - ← covers · [Maui Derm Hawaii 2026](../../../evidence/conferences/maui-derm-2026.md)
 - ← covers · [Winter Clinical Dermatology Conference Hawaii 2026](../../../evidence/conferences/winter-clinical-hawaii-2026.md)
-### Experts on Atopic dermatitis (61)
+### Experts on Atopic dermatitis (65)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -162,6 +162,14 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT00691366 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00696397 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00660127 · PRINCIPAL_INVESTIGATOR
+- **[Ian A Myles](../../../../people/ian-a-myles.md)** (3 sources · last seen 2024 · auto, not reviewed)
+  - ClinicalTrials.gov NCT06096857 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03018275 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04864886 · PRINCIPAL_INVESTIGATOR
+- **[Jacob Mashiah](../../../../people/jacob-mashiah.md)** (3 sources · last seen 2020 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04283968 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02031445 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04613037 · PRINCIPAL_INVESTIGATOR
 - **[James Lee](../../../../people/james-lee.md)** (3 sources · last seen 2018 · auto, not reviewed)
   - ClinicalTrials.gov NCT03415282 · STUDY_CHAIR
   - ClinicalTrials.gov NCT03394677 · STUDY_CHAIR
@@ -198,6 +206,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT03874039 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03770858 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03813472 · PRINCIPAL_INVESTIGATOR
+- **[Steve Feldman](../../../../people/steve-feldman.md)** (3 sources · last seen 2008 · auto, not reviewed)
+  - ClinicalTrials.gov NCT00693693 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00654355 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00690833 · PRINCIPAL_INVESTIGATOR
 - **[Emma Guttman-Yassky](../../../../people/emma-guttman-yassky.md)** (2 sources · last seen 2026 · auto, not reviewed)
   - PubMed atopic-dermatitis:name:guttman-yassky|emma · 65 papers
   - PubMed atopic-dermatitis:orcid:0000-0002-9363-324X · 33 papers
@@ -227,6 +239,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - speaker, atopic dermatitis in children and stature · Winter Clinical Dermatology Conference Hawaii 2026
 - **[Edward (Ted) Lain](../../../../people/edward-lain.md)** (1 source · last seen 2026 · industry-paid $629,999 (2025))
   - speaker, EBGLYSS (lebrikizumab) in atopic dermatitis (non-CME) · Winter Clinical Dermatology Conference Hawaii 2026
+- **[Eita Fujimoto](../../../../people/eita-fujimoto.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed atopic-dermatitis:name:fujimoto|eita · 28 papers
 - **[Elizabeth (Lisa) A. Swanson](../../../../people/lisa-swanson.md)** (1 source · last seen 2026 · industry-paid $651,889 (2025))
   - speaker, atopic dermatitis in children and stature · Winter Clinical Dermatology Conference Hawaii 2026
 - **[Gowri Kabbur](../../../../people/gowri-kabbur.md)** (1 source · last seen 2026 · industry-paid $402 (2025))

@@ -38,6 +38,9 @@ affiliations:
 - text: Department of Dermatology, Icahn School of Medicine at Mount Sinai, New York, New York.
   as_of: '2026'
   source: pubmed
+- text: Icahn School of Medicine at Mount Sinai
+  as_of: '2017'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06336343
@@ -157,3 +160,4 @@ The same surname and first initial appear across these sources, so they are merg
 ### Affiliations
 - Ichan School of Medicine (2024)
 - Department of Dermatology, Icahn School of Medicine at Mount Sinai, New York, New York. (2026)
+- Icahn School of Medicine at Mount Sinai (2017)

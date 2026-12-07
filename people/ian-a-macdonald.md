@@ -6,6 +6,9 @@ affiliations:
 - text: School of Life Sciences, The University of Nottingham
   as_of: '2015'
   source: clinicaltrials
+- text: University of Nottingham
+  as_of: '2009'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02412774
@@ -96,3 +99,4 @@ records:
 - ClinicalTrials.gov [NCT01201590](https://clinicaltrials.gov/study/NCT01201590) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - School of Life Sciences, The University of Nottingham (2015)
+- University of Nottingham (2009)

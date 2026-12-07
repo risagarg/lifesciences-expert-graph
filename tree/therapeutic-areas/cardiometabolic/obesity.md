@@ -18,7 +18,7 @@ summary: Chronic weight management in adults with obesity, or overweight with a 
 - ← in development for · [Retatrutide](mechanisms/incretin-and-amylin/retatrutide.md)
 - ← indicated for · [Semaglutide](mechanisms/incretin-and-amylin/semaglutide.md)
 - ← indicated for · [Tirzepatide](mechanisms/incretin-and-amylin/tirzepatide.md)
-### Experts on Obesity (51)
+### Experts on Obesity (52)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Samuel Klein](../../../people/samuel-klein.md)** (28 sources · last seen 2025 · auto, not reviewed)
@@ -374,6 +374,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT02562014 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01731197 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00374218 · PRINCIPAL_INVESTIGATOR
+- **[Sean Wharton](../../../people/sean-wharton.md)** (3 sources · last seen 2026)
+  - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
+  - PubMed obesity:name:wharton|sean · 15 papers
+  - PubMed obesity:orcid:0000-0003-0111-1530 · 8 papers
 - **[Deborah Horn](../../../people/deborah-horn.md)** (2 sources · last seen 2026)
   - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
   - poster presenter, SURMOUNT-5 post hoc, weight reduction and weight cycling · ObesityWeek 2025
@@ -387,9 +391,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Ildiko Lingvay](../../../people/ildiko-lingvay.md)** (2 sources · last seen 2026 · auto, not reviewed · industry-paid $170,873 (2025))
   - PubMed obesity:name:lingvay|ildiko · 9 papers
   - PubMed obesity:orcid:0000-0001-7006-7401 · 8 papers
-- **[Sean Wharton](../../../people/sean-wharton.md)** (2 sources · last seen 2026)
-  - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
-  - PubMed obesity:name:wharton|sean · 15 papers
 - **[Julio Rosenstock](../../../people/julio-rosenstock.md)** (2 sources · last seen 2026 · industry-paid $141,269 (2025))
   - PubMed obesity:name:rosenstock|julio · 8 papers
 - **[Alpana Shukla](../../../people/alpana-shukla.md)** (1 source · last seen 2025 · industry-paid $3,958 (2025))
@@ -430,6 +431,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed obesity:name:ahmad|nadia n · 9 papers
 - **[Nasreen Alfaris](../../../people/nasreen-alfaris.md)** (1 source · last seen 2025 · industry-paid $10,786 (2025))
   - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
+- **[Naveed Sattar](../../../people/naveed-sattar.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed obesity:orcid:0000-0002-1604-2593 · 8 papers
 - **[Paolo Sbraccia](../../../people/paolo-sbraccia.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed obesity:name:sbraccia|paolo · 8 papers
 - **[Robert F Kushner](../../../people/robert-f-kushner.md)** (1 source · last seen 2026 · auto, not reviewed)

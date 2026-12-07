@@ -9,6 +9,9 @@ affiliations:
 - text: 'Department of Dermatology, University of North Carolina School of Medicine, Chapel Hill, North Carolina; European Hidradenitis Suppurativa Foundation (EHSF) e.V., Dessau, Germany. Electronic address: christopher_sayed@med.unc.edu.'
   as_of: '2026'
   source: pubmed
+- text: UNC Dermatology
+  as_of: '2016'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT07800416
@@ -92,3 +95,4 @@ payments:
 ### Affiliations
 - University of North Carolina, Chapel Hill (2026)
 - Department of Dermatology, University of North Carolina School of Medicine, Chapel Hill, North Carolina; European Hidradenitis Suppurativa Foundation (EHSF) e.V., Dessau, Germany. Electronic address: christopher_sayed@med.unc.edu. (2026)
+- UNC Dermatology (2016)

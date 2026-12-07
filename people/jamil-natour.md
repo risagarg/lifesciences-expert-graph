@@ -6,6 +6,9 @@ affiliations:
 - text: Federal University of São Paulo
   as_of: '2014'
   source: clinicaltrials
+- text: Universidade Federal de São Paulo
+  as_of: '2015'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02598739
@@ -62,3 +65,4 @@ records:
 - ClinicalTrials.gov [NCT02370225](https://clinicaltrials.gov/study/NCT02370225) — STUDY_CHAIR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Federal University of São Paulo (2014)
+- Universidade Federal de São Paulo (2015)

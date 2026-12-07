@@ -9,6 +9,9 @@ affiliations:
 - text: Department of Medicine 1 - Gastroenterology, Pneumology and Endocrinology, University Clinic Erlangen, Germany
   as_of: '2014'
   source: clinicaltrials
+- text: Department of Medicine I, University of Erlangen-Nuremberg, Germany
+  as_of: '2011'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01102855
@@ -59,3 +62,4 @@ records:
 ### Affiliations
 - University of Erlangen-Nürnberg (2009)
 - Department of Medicine 1 - Gastroenterology, Pneumology and Endocrinology, University Clinic Erlangen, Germany (2014)
+- Department of Medicine I, University of Erlangen-Nuremberg, Germany (2011)

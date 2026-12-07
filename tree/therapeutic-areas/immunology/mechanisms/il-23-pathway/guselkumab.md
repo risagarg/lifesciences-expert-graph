@@ -26,7 +26,7 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Silvio Danese](../../../../../people/silvio-danese.md)** (13 sources · last seen 2026)
   - first author, ASTRO, subcutaneous guselkumab in UC, week 48 · ECCO Congress 2026
   - first author, GALAXI 2 & 3, extraintestinal manifestations in Crohn's · ECCO Congress 2026
-- **[Geert R. D'Haens](../../../../../people/geert-r-dhaens.md)** (9 sources · last seen 2026)
+- **[Geert R. D'Haens](../../../../../people/geert-r-dhaens.md)** (10 sources · last seen 2026)
   - first author, GALAXI 2, GALAXI 3 and GRAVITI, guselkumab in Crohn's through week 96 · ECCO Congress 2026
 - **[Marc Ferrante](../../../../../people/marc-ferrante.md)** (9 sources · last seen 2026)
   - first author, GALAXI 2 & 3, disease duration and guselkumab response in Crohn's · ECCO Congress 2026

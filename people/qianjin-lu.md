@@ -6,6 +6,9 @@ affiliations:
 - text: Central South University
   as_of: '2020'
   source: clinicaltrials
+- text: Chinese Academy of Medical Sciences Hospital of Skin Disease
+  as_of: '2023'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04435392
@@ -54,3 +57,4 @@ records:
 - ClinicalTrials.gov [NCT06009094](https://clinicaltrials.gov/study/NCT06009094) — PRINCIPAL_INVESTIGATOR · [Atopic dermatitis](../tree/therapeutic-areas/immunology/dermatology/atopic-dermatitis.md)
 ### Affiliations
 - Central South University (2020)
+- Chinese Academy of Medical Sciences Hospital of Skin Disease (2023)

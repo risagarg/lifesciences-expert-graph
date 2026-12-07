@@ -6,6 +6,9 @@ affiliations:
 - text: State Key Laboratory for Quality Ensurance and Sustainable Use of Dao-di Herbs, Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, China.
   as_of: '2026'
   source: pubmed
+- text: Department of Rheumatology and Clinical Immunology, Chinese Academy of Medical Sciences & Peking Union Medical College, National Clinical Research Center for Dermatologic and Immunologic Diseases (NCRC-DID), Ministry of Science & Technology, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital (PUMCH), Key Laboratory of Rheumatology and Clinical Immunology, Ministry of Education; No.1 Shuaifuyuan, Dongcheng District, Beijing, China.
+  as_of: '2026'
+  source: pubmed
 records:
 - source: pubmed
   id: rheumatoid-arthritis:name:wang|qian
@@ -43,3 +46,4 @@ payments:
 - **Industry payments 2025:** none reported in [CMS Open Payments](https://openpaymentsdata.cms.gov/)
 ### Affiliations
 - State Key Laboratory for Quality Ensurance and Sustainable Use of Dao-di Herbs, Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, China. (2026)
+- Department of Rheumatology and Clinical Immunology, Chinese Academy of Medical Sciences & Peking Union Medical College, National Clinical Research Center for Dermatologic and Immunologic Diseases (NCRC-DID), Ministry of Science & Technology, State Key Laboratory of Complex Severe and Rare Diseases, Peking Union Medical College Hospital (PUMCH), Key Laboratory of Rheumatology and Clinical Immunology, Ministry of Education; No.1 Shuaifuyuan, Dongcheng District, Beijing, China. (2026)

@@ -6,6 +6,9 @@ affiliations:
 - text: Shanghai Research Institute of Acupuncture and Meridian
   as_of: '2019'
   source: clinicaltrials
+- text: Shanghai Institute of Acupuncture, Moxibustion and Meridian
+  as_of: '2015'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT04211129
@@ -61,3 +64,4 @@ records:
 - ClinicalTrials.gov [NCT04187820](https://clinicaltrials.gov/study/NCT04187820) — STUDY_CHAIR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 ### Affiliations
 - Shanghai Research Institute of Acupuncture and Meridian (2019)
+- Shanghai Institute of Acupuncture, Moxibustion and Meridian (2015)

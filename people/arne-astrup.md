@@ -12,6 +12,9 @@ affiliations:
 - text: Department of Obesity and Nutritional Sciences, Novo Nordisk Foundation
   as_of: '2023'
   source: clinicaltrials
+- text: Department of Human Nutrition, RVAU
+  as_of: '2005'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01198431
@@ -216,3 +219,4 @@ records:
 - Department of Human Nutrition, Faculty of LIFE Sciences, University of Copenhagen (2009)
 - Department of Nutrition, Exercise and Sports (2013)
 - Department of Obesity and Nutritional Sciences, Novo Nordisk Foundation (2023)
+- Department of Human Nutrition, RVAU (2005)

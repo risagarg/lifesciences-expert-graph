@@ -6,6 +6,9 @@ affiliations:
 - text: UMass Chan Medical School
   as_of: '2026'
   source: clinicaltrials
+- text: Assistant Professor of Dermatology
+  as_of: '2022'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT07756346
@@ -63,3 +66,4 @@ payments:
 - **Industry payments 2025:** $2,453 from 3 companies. Top: UCB SA $1,625 (Consulting Fee); ABBVIE INC. $795 (Travel and Lodging, Food and Beverage); UCB, Inc. $33 (Food and Beverage). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - UMass Chan Medical School (2026)
+- Assistant Professor of Dermatology (2022)

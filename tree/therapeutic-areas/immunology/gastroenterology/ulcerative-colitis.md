@@ -12,7 +12,7 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Digestive Disease Week (DDW) 2025](../../../evidence/conferences/ddw-2025.md)
 - ← covers · [ECCO Congress 2026](../../../evidence/conferences/ecco-2026.md)
-### Experts on Ulcerative colitis (50)
+### Experts on Ulcerative colitis (51)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Silvio Danese](../../../../people/silvio-danese.md)** (13 sources · last seen 2026)
@@ -29,13 +29,13 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT02469103 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04014413 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03122613 · PRINCIPAL_INVESTIGATOR
+- **[Geert R. D'Haens](../../../../people/geert-r-dhaens.md)** (10 sources · last seen 2026)
+  - PubMed ulcerative-colitis:name:d'haens|geert · 20 papers
 - **[Marc Ferrante](../../../../people/marc-ferrante.md)** (9 sources · last seen 2026)
   - ClinicalTrials.gov NCT02914717 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03142113 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02910375 · PRINCIPAL_INVESTIGATOR
-- **[Geert R. D'Haens](../../../../people/geert-r-dhaens.md)** (9 sources · last seen 2026)
-  - PubMed ulcerative-colitis:name:d'haens|geert · 20 papers
-- **[Dan Turner](../../../../people/dan-turner.md)** (8 sources · last seen 2026)
+- **[Dan Turner](../../../../people/dan-turner.md)** (9 sources · last seen 2027)
   - first author, PURSUIT 2, golimumab in pediatric UC · Digestive Disease Week (DDW) 2025
 - **[Brian G Feagan](../../../../people/brian-g-feagan.md)** (7 sources · last seen 2026 · auto, not reviewed)
   - ClinicalTrials.gov NCT01059344 · STUDY_CHAIR
@@ -185,6 +185,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - first author, QUASAR long-term extension, guselkumab in UC through week 92 · Digestive Disease Week (DDW) 2025
 - **[Javier P Gisbert](../../../../people/javier-p-gisbert.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed ulcerative-colitis:orcid:0000-0003-2090-3445 · 20 papers
+- **[María Chaparro](../../../../people/maria-chaparro.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed ulcerative-colitis:orcid:0000-0002-9275-4242 · 19 papers
 - **[Michael Osso](../../../../people/michael-osso.md)** (1 source · last seen 2026)
   - President and CEO, named 2026 National Health Council board chair · Patient organization leaders
 - **[Millie D. Long](../../../../people/millie-d-long.md)** (1 source · last seen 2025)

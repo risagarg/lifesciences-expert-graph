@@ -22,7 +22,7 @@ sources:
 ### Experts on Ustekinumab (5)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
-- **[Dan Turner](../../../../../people/dan-turner.md)** (8 sources · last seen 2026)
+- **[Dan Turner](../../../../../people/dan-turner.md)** (9 sources · last seen 2027)
   - first author, UNITI Jr, ustekinumab safety and efficacy in pediatric Crohn's · ECCO Congress 2026
 - **[Elisabeth de Greef](../../../../../people/elisabeth-de-greef.md)** (2 sources · last seen 2026)
   - first author, UNITI Jr, ustekinumab in pediatric Crohn's · Digestive Disease Week (DDW) 2025

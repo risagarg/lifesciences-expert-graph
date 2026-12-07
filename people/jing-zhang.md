@@ -6,6 +6,9 @@ affiliations:
 - text: Department of Rheumatology and Immunology, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Nanjing University, Nanjing, 210008, China. izhangjing0504@163.com.
   as_of: '2026'
   source: pubmed
+- text: Chinese Medicine Germplasm Resources Innovation and Effective Uses Key Laboratory of Sichuan Province, School of Ethnic Medicine, Chengdu University of Traditional Chinese Medicine, Chengdu, 611137, China.
+  as_of: '2027'
+  source: pubmed
 records:
 - source: pubmed
   id: rheumatoid-arthritis:name:zhang|jing
@@ -26,3 +29,4 @@ records:
 - PubMed rheumatoid-arthritis:name:zhang|jing — 16 papers · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Department of Rheumatology and Immunology, Nanjing Drum Tower Hospital, Affiliated Hospital of Medical School, Nanjing University, Nanjing, 210008, China. izhangjing0504@163.com. (2026)
+- Chinese Medicine Germplasm Resources Innovation and Effective Uses Key Laboratory of Sichuan Province, School of Ethnic Medicine, Chengdu University of Traditional Chinese Medicine, Chengdu, 611137, China. (2027)

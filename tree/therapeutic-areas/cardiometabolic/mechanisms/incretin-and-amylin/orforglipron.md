@@ -24,9 +24,9 @@ Approved for adults with obesity, or overweight with weight-related medical prob
 ### Experts on Orforglipron (5)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
-- **[Deborah Horn](../../../../../people/deborah-horn.md)** (2 sources · last seen 2026)
+- **[Sean Wharton](../../../../../people/sean-wharton.md)** (3 sources · last seen 2026)
   - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
-- **[Sean Wharton](../../../../../people/sean-wharton.md)** (2 sources · last seen 2026)
+- **[Deborah Horn](../../../../../people/deborah-horn.md)** (2 sources · last seen 2026)
   - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
 - **[Alpana Shukla](../../../../../people/alpana-shukla.md)** (1 source · last seen 2025 · industry-paid $3,958 (2025))
   - speaker, Lilly corporate session: orforglipron phase 3 (ATTAIN-2) · ObesityWeek 2025
