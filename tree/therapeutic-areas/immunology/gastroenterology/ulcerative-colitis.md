@@ -12,7 +12,7 @@ summary: Not built out yet.
 ### Connections
 - ← covers · [Digestive Disease Week (DDW) 2025](../../../evidence/conferences/ddw-2025.md)
 - ← covers · [ECCO Congress 2026](../../../evidence/conferences/ecco-2026.md)
-### Experts on Ulcerative colitis (51)
+### Experts on Ulcerative colitis (53)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Silvio Danese](../../../../people/silvio-danese.md)** (13 sources · last seen 2026)
@@ -29,6 +29,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT02469103 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04014413 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03122613 · PRINCIPAL_INVESTIGATOR
+- **[Arie Levine](../../../../people/arie-levine.md)** (11 sources · last seen 2021 · auto, not reviewed)
+  - ClinicalTrials.gov NCT01201122 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT03980405 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02345733 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02734589 · PRINCIPAL_INVESTIGATOR
 - **[Geert R. D'Haens](../../../../people/geert-r-dhaens.md)** (10 sources · last seen 2026)
   - PubMed ulcerative-colitis:name:d'haens|geert · 20 papers
 - **[Marc Ferrante](../../../../people/marc-ferrante.md)** (9 sources · last seen 2026)
@@ -165,6 +170,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - first author, ANTHEM-UC, icotrokinra reduces inflammation in UC · ECCO Congress 2026
 - **[Elisabeth de Greef](../../../../people/elisabeth-de-greef.md)** (2 sources · last seen 2026)
   - first author, UNIFI Jr, ustekinumab in pediatric UC (two abstracts) · ECCO Congress 2026
+- **[Jean-Frederic Colombel](../../../../people/jean-frederic-colombel.md)** (2 sources · last seen 2026 · auto, not reviewed · industry-paid $103,239 (2025))
+  - PubMed ulcerative-colitis:name:colombel|jean-frederic · 20 papers
 - **[Johan Burisch](../../../../people/johan-burisch.md)** (2 sources · last seen 2026 · auto, not reviewed)
   - PubMed ulcerative-colitis:orcid:0000-0002-3312-5139 · 19 papers
 - **[Stefan Schreiber](../../../../people/stefan-schreiber.md)** (2 sources · last seen 2026)

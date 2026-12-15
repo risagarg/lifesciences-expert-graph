@@ -6,6 +6,9 @@ affiliations:
 - text: University of Missouri-Columbia
   as_of: '2026'
   source: clinicaltrials
+- text: Washington University School of Medicine
+  as_of: '2012'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT07581860
@@ -67,16 +70,22 @@ records:
   covers: therapeutic-areas/cardiometabolic/obesity
   year: '2027'
   url: https://clinicaltrials.gov/study/NCT07083557
+- source: clinicaltrials
+  id: NCT07979426
+  role: PRINCIPAL_INVESTIGATOR
+  covers: therapeutic-areas/cardiometabolic/obesity
+  year: '2026'
+  url: https://clinicaltrials.gov/study/NCT07979426
 ---
 
 <!-- GENERATED: edit above this line; run python3 scripts/build.py -->
 
 **Path:** [All experts](../EXPERTS.md) / Bettina Mittendorfer
 
-**10 sources · last seen 2027 · auto, not reviewed**
+**11 sources · last seen 2027 · auto, not reviewed**
 ### Expertise
-- [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md) (10)
-### Data records (10)
+- [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md) (11)
+### Data records (11)
 - ClinicalTrials.gov [NCT07581860](https://clinicaltrials.gov/study/NCT07581860) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 - ClinicalTrials.gov [NCT06571487](https://clinicaltrials.gov/study/NCT06571487) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 - ClinicalTrials.gov [NCT01538836](https://clinicaltrials.gov/study/NCT01538836) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
@@ -87,5 +96,7 @@ records:
 - ClinicalTrials.gov [NCT06335771](https://clinicaltrials.gov/study/NCT06335771) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 - ClinicalTrials.gov [NCT00805207](https://clinicaltrials.gov/study/NCT00805207) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 - ClinicalTrials.gov [NCT07083557](https://clinicaltrials.gov/study/NCT07083557) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
+- ClinicalTrials.gov [NCT07979426](https://clinicaltrials.gov/study/NCT07979426) — PRINCIPAL_INVESTIGATOR · [Obesity](../tree/therapeutic-areas/cardiometabolic/obesity.md)
 ### Affiliations
 - University of Missouri-Columbia (2026)
+- Washington University School of Medicine (2012)

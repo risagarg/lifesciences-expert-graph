@@ -6,6 +6,9 @@ affiliations:
 - text: Ottawa Hospital Research Institute
   as_of: '2023'
   source: clinicaltrials
+- text: University of Ottawa
+  as_of: '2021'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06580886
@@ -33,3 +36,4 @@ records:
 - ClinicalTrials.gov [NCT04587362](https://clinicaltrials.gov/study/NCT04587362) — PRINCIPAL_INVESTIGATOR · [Psoriatic arthritis](../tree/therapeutic-areas/immunology/rheumatology/psoriatic-arthritis.md)
 ### Affiliations
 - Ottawa Hospital Research Institute (2023)
+- University of Ottawa (2021)

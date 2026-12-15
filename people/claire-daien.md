@@ -11,6 +11,9 @@ affiliations:
 - text: University Hospital, Montpellier
   as_of: '2019'
   source: clinicaltrials
+- text: CHU of Montpellier
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03755297
@@ -54,3 +57,4 @@ records:
 - ClinicalTrials.gov [NCT05198271](https://clinicaltrials.gov/study/NCT05198271) — STUDY_DIRECTOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - University Hospital, Montpellier (2019)
+- CHU of Montpellier (2020)

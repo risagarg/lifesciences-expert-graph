@@ -11,7 +11,7 @@ summary: Not built out yet.
 **Path:** [Healthcare & Life Sciences](../../../README.md) / [Therapeutic areas](../../README.md) / [Immunology & inflammation](../README.md) / [Rheumatology](README.md) / Rheumatoid arthritis
 ### Connections
 - ← covers · [ACR Convergence 2025](../../../evidence/conferences/acr-convergence-2025.md)
-### Experts on Rheumatoid arthritis (71)
+### Experts on Rheumatoid arthritis (74)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Boehringer Ingelheim](../../../../people/boehringer-ingelheim.md)** (17 sources · last seen 2016 · auto, not reviewed)
@@ -121,6 +121,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT04739852 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03856190 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03785197 · PRINCIPAL_INVESTIGATOR
+- **[Denis MULLEMAN](../../../../people/denis-mulleman.md)** (4 sources · last seen 2017 · auto, not reviewed)
+  - ClinicalTrials.gov NCT02304354 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01382160 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00840957 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03416543 · PRINCIPAL_INVESTIGATOR
 - **[Ellen-Margrethe Hauge](../../../../people/ellen-margrethe-hauge.md)** (4 sources · last seen 2024 · auto, not reviewed)
   - ClinicalTrials.gov NCT03429426 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT07363980 · STUDY_CHAIR
@@ -197,6 +202,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed rheumatoid-arthritis:name:sparks|jeffrey a · 14 papers
 - **[Jian Liu](../../../../people/jian-liu.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed rheumatoid-arthritis:name:liu|jian · 18 papers
+- **[Jing Luo](../../../../people/jing-luo.md)** (1 source · last seen 2027 · auto, not reviewed)
+  - PubMed rheumatoid-arthritis:name:luo|jing · 14 papers
 - **[Jing Wang](../../../../people/jing-wang.md)** (1 source · last seen 2027 · auto, not reviewed)
   - PubMed rheumatoid-arthritis:name:wang|jing · 14 papers
 - **[Jing Zhang](../../../../people/jing-zhang.md)** (1 source · last seen 2026 · auto, not reviewed)
@@ -211,6 +218,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed rheumatoid-arthritis:name:baker|joshua f · 20 papers
 - **[Karen Smith](../../../../people/karen-smith.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $25 (2025))
   - Medicare Part D 2013:1154317378:rheumatoid-arthritis · 98 claims
+- **[Ke Xu](../../../../people/ke-xu.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed rheumatoid-arthritis:name:xu|ke · 14 papers
 - **[Kristin Gowin](../../../../people/kristin-gowin.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $28,269 (2025))
   - Medicare Part D 2013:1033172895:rheumatoid-arthritis · 96 claims
 - **[Lama Hashish](../../../../people/lama-hashish.md)** (1 source · last seen 2013 · auto, not reviewed · industry-paid $1,462 (2025))

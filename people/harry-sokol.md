@@ -6,6 +6,9 @@ affiliations:
 - text: Assistance Publique - Hôpitaux de Paris
   as_of: '2026'
   source: clinicaltrials
+- text: APHP
+  as_of: '2014'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT07300553
@@ -62,3 +65,4 @@ records:
 - ClinicalTrials.gov [NCT03483246](https://clinicaltrials.gov/study/NCT03483246) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - Assistance Publique - Hôpitaux de Paris (2026)
+- APHP (2014)

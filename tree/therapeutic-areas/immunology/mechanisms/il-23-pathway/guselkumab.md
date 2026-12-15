@@ -43,11 +43,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - first author, guselkumab IV or SC induction pharmacokinetics in UC · ECCO Congress 2026
 - **[Remo Panaccione](../../../../../people/remo-panaccione.md)** (3 sources · last seen 2026)
   - first author, GALAXI 2 & 3 long-term extension, guselkumab dose adjustment in Crohn's · ECCO Congress 2026
-- **[Stefan Schreiber](../../../../../people/stefan-schreiber.md)** (2 sources · last seen 2026)
-  - first author, GRAVITI and GALAXI 2/3, machine learning response patterns to guselkumab in Crohn's · ECCO Congress 2026
-- **[Ailsa Hart](../../../../../people/ailsa-hart.md)** (1 source · last seen 2025)
+- **[Ailsa Hart](../../../../../people/ailsa-hart.md)** (2 sources · last seen 2027)
   - first author, GRAVITI, subcutaneous guselkumab through week 48 · Digestive Disease Week (DDW) 2025
   - first author, GRAVITI, guselkumab induction by baseline demographics · Digestive Disease Week (DDW) 2025
+- **[Stefan Schreiber](../../../../../people/stefan-schreiber.md)** (2 sources · last seen 2026)
+  - first author, GRAVITI and GALAXI 2/3, machine learning response patterns to guselkumab in Crohn's · ECCO Congress 2026
 - **[Anita Afzali](../../../../../people/anita-afzali.md)** (1 source · last seen 2025 · industry-paid $66,646 (2025))
   - first author, GALAXI 2 & 3, early-disease efficacy of guselkumab · Digestive Disease Week (DDW) 2025
   - first author, GALAXI and GRAVITI, symptoms and quality of life with guselkumab · Digestive Disease Week (DDW) 2025

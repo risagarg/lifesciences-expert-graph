@@ -12,6 +12,9 @@ affiliations:
 - text: The Hospital of Vestfold
   as_of: '2022'
   source: clinicaltrials
+- text: Morbid Obesity Centre, Vestfold Hospital Trust, Tønsberg, Norway
+  as_of: '2011'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00273104
@@ -111,3 +114,4 @@ records:
 - Hospital of Vestfold (2005)
 - Vestfold Hospital Trust/The Hospital of Vestfold (2009)
 - The Hospital of Vestfold (2022)
+- Morbid Obesity Centre, Vestfold Hospital Trust, Tønsberg, Norway (2011)

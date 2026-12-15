@@ -9,6 +9,9 @@ affiliations:
 - text: UCSF Psoriasis and Skin Treatment Center, Department of Dermatology, University of California, San Francisco
   as_of: '2008'
   source: clinicaltrials
+- text: UCSF Department of Dermatology
+  as_of: '2010'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00924950
@@ -98,3 +101,4 @@ payments:
 ### Affiliations
 - University of California, San Francisco (2009)
 - UCSF Psoriasis and Skin Treatment Center, Department of Dermatology, University of California, San Francisco (2008)
+- UCSF Department of Dermatology (2010)

@@ -9,6 +9,9 @@ affiliations:
 - text: DermResearch, PLLC
   as_of: '2013'
   source: clinicaltrials
+- text: Skin Sciences, PLLC
+  as_of: '2021'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00302445
@@ -98,3 +101,4 @@ payments:
 ### Affiliations
 - Derm Research, PLLC (2006)
 - DermResearch, PLLC (2013)
+- Skin Sciences, PLLC (2021)

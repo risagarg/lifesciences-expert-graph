@@ -18,6 +18,9 @@ affiliations:
 - text: University of Chicago Medicine Inflammatory Bowel Disease Center, Chicago, Illinois.
   as_of: '2026'
   source: pubmed
+- text: Digestive Diseases Center, University of Chicago Medicine, Chicago, IL, USA.
+  as_of: '2027'
+  source: pubmed
 records:
 - source: pubmed
   id: crohns-disease:name:rubin|david t
@@ -125,3 +128,4 @@ payments:
 - Inflammatory Bowel Disease Center, University of Chicago Medicine, Chicago, Illinois. (2026)
 - University of Chicago (2025)
 - University of Chicago Medicine Inflammatory Bowel Disease Center, Chicago, Illinois. (2026)
+- Digestive Diseases Center, University of Chicago Medicine, Chicago, IL, USA. (2027)

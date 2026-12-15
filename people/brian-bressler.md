@@ -9,6 +9,12 @@ affiliations:
 - text: Department of Medicine, Division of Gastroenterology, UBC
   as_of: '2012'
   source: clinicaltrials
+- text: University of British Columbia
+  as_of: '2011'
+  source: clinicaltrials
+- text: Division of Gastroenterology, Department of Medicine St. Paul's Hospital, Vancouver, BC, Canada
+  as_of: '2015'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01736046
@@ -73,3 +79,5 @@ records:
 ### Affiliations
 - UBC (2012)
 - Department of Medicine, Division of Gastroenterology, UBC (2012)
+- University of British Columbia (2011)
+- Division of Gastroenterology, Department of Medicine St. Paul's Hospital, Vancouver, BC, Canada (2015)

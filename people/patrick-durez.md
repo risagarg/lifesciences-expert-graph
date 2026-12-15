@@ -12,6 +12,9 @@ affiliations:
 - text: Cliniques Universitaires St Luc
   as_of: '2009'
   source: clinicaltrials
+- text: Cliniques universitaires Saint-Luc- Université Catholique de Louvain
+  as_of: '2019'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02928276
@@ -76,3 +79,4 @@ records:
 - Clinique Universitaire Saint-Luc (2016)
 - UCLouvain - IREC (2020)
 - Cliniques Universitaires St Luc (2009)
+- Cliniques universitaires Saint-Luc- Université Catholique de Louvain (2019)

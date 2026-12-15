@@ -9,6 +9,9 @@ affiliations:
 - text: University of Nottingham
   as_of: '2009'
   source: clinicaltrials
+- text: Nottingham University
+  as_of: '2011'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02412774
@@ -100,3 +103,4 @@ records:
 ### Affiliations
 - School of Life Sciences, The University of Nottingham (2015)
 - University of Nottingham (2009)
+- Nottingham University (2011)

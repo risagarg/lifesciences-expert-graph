@@ -6,6 +6,9 @@ affiliations:
 - text: College of Pharmacy, Anhui University of Chinese Medicine, Qian Jiang Road 1, Hefei 230012, China; Key Laboratory of Xin'an Medicine, Ministry of Education, Hefei 230038, China.
   as_of: '2026'
   source: pubmed
+- text: Beijing University of Chinese Medicine, China-Japan Friendship Hospital, Beijing, 100029, China.
+  as_of: '2027'
+  source: pubmed
 records:
 - source: pubmed
   id: rheumatoid-arthritis:name:wang|yan
@@ -64,3 +67,4 @@ payments:
 - **Industry payments 2025:** $2,770 from 17 companies. Top: GENZYME CORPORATION $411 (Food and Beverage); Incyte Corporation $353 (Food and Beverage); Regeneron Healthcare Solutions, Inc. $340 (Food and Beverage). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - College of Pharmacy, Anhui University of Chinese Medicine, Qian Jiang Road 1, Hefei 230012, China; Key Laboratory of Xin'an Medicine, Ministry of Education, Hefei 230038, China. (2026)
+- Beijing University of Chinese Medicine, China-Japan Friendship Hospital, Beijing, 100029, China. (2027)

@@ -6,6 +6,9 @@ affiliations:
 - text: cl
   as_of: '2026'
   source: clinicaltrials
+- text: University Hospital, Clermont-Ferrand
+  as_of: '2026'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT07471438
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT07292012](https://clinicaltrials.gov/study/NCT07292012) — PRINCIPAL_INVESTIGATOR · [Crohn's disease](../tree/therapeutic-areas/immunology/gastroenterology/crohns-disease.md)
 ### Affiliations
 - cl (2026)
+- University Hospital, Clermont-Ferrand (2026)

@@ -12,6 +12,9 @@ affiliations:
 - text: dreamacres1@aol.com
   as_of: '2018'
   source: clinicaltrials
+- text: Windsor Dermatology, East Windsor, NJ 08520
+  as_of: '2007'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01982552
@@ -109,3 +112,4 @@ payments:
 - Psoriasis Treatment Center of Central New Jersey, East Windsor, NJ (2013)
 - Psoriasis Treatment Center of Central New Jersey (2008)
 - dreamacres1@aol.com (2018)
+- Windsor Dermatology, East Windsor, NJ 08520 (2007)

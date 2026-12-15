@@ -6,6 +6,9 @@ affiliations:
 - text: University of Athens, Medical School, Greece
   as_of: '2012'
   source: clinicaltrials
+- text: 4th Department of Internal Medicine, University of Athens, Greece
+  as_of: '2005'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01558375
@@ -33,3 +36,4 @@ records:
 - ClinicalTrials.gov [NCT00329823](https://clinicaltrials.gov/study/NCT00329823) — STUDY_DIRECTOR · [Hidradenitis suppurativa](../tree/therapeutic-areas/immunology/dermatology/hidradenitis-suppurativa.md)
 ### Affiliations
 - University of Athens, Medical School, Greece (2012)
+- 4th Department of Internal Medicine, University of Athens, Greece (2005)

@@ -6,6 +6,9 @@ affiliations:
 - text: Icahn School of Medicine at Mount Sinai
   as_of: '2015'
   source: clinicaltrials
+- text: MOUNT SINAI HOSPITAL
+  as_of: '2020'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02594098
@@ -101,3 +104,4 @@ payments:
 - **Industry payments 2025:** $188,459 from 19 companies. Top: Eli Lilly and Company $46,200 (Consulting Fee, Compensation for services other than consulting, including serving as faculty or as a speaker at a venue other than a continuing education program); Amgen Inc. $32,162 (Consulting Fee, Travel and Lodging); PFIZER INC. $27,295 (Consulting Fee, Honoraria). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - Icahn School of Medicine at Mount Sinai (2015)
+- MOUNT SINAI HOSPITAL (2020)

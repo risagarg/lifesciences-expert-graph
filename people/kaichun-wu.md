@@ -6,6 +6,9 @@ affiliations:
 - text: Xijing Hospital
   as_of: '2025'
   source: clinicaltrials
+- text: The First Affiliated Hospital of Fourth Military Medical University, PLA
+  as_of: '2019'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT06995170
@@ -61,3 +64,4 @@ records:
 - ClinicalTrials.gov [NCT04176588](https://clinicaltrials.gov/study/NCT04176588) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - Xijing Hospital (2025)
+- The First Affiliated Hospital of Fourth Military Medical University, PLA (2019)

@@ -9,6 +9,9 @@ affiliations:
 - text: Erasmus Medical Center, Rotterdam, the Netherlands.
   as_of: '2025'
   source: pubmed
+- text: Erasmus Medical Center
+  as_of: '2017'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03238469
@@ -44,3 +47,4 @@ records:
 ### Affiliations
 - Professor (2017)
 - Erasmus Medical Center, Rotterdam, the Netherlands. (2025)
+- Erasmus Medical Center (2017)

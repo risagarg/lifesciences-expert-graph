@@ -6,6 +6,9 @@ affiliations:
 - text: Peking Union Medical College Hospital
   as_of: '2018'
   source: clinicaltrials
+- text: Department of Rheumatology and Immunology, Peking Union Medical College Hospital
+  as_of: '2017'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03522415
@@ -82,3 +85,4 @@ records:
 - ClinicalTrials.gov [NCT03254966](https://clinicaltrials.gov/study/NCT03254966) — PRINCIPAL_INVESTIGATOR · [Rheumatoid arthritis](../tree/therapeutic-areas/immunology/rheumatology/rheumatoid-arthritis.md)
 ### Affiliations
 - Peking Union Medical College Hospital (2018)
+- Department of Rheumatology and Immunology, Peking Union Medical College Hospital (2017)

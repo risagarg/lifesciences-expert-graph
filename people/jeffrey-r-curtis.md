@@ -6,6 +6,9 @@ affiliations:
 - text: University of Alabama at Birmingham
   as_of: '2016'
   source: clinicaltrials
+- text: Foundation for Advancing Science Technology Education and Research
+  as_of: '2021'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT02538341
@@ -72,3 +75,4 @@ payments:
 - **Industry payments 2025:** $49,770 from 11 companies. Top: Janssen Scientific Affairs, LLC $12,072 (Consulting Fee, Travel and Lodging); AstraZeneca UK Limited $5,907 (Consulting Fee); Sandoz Inc. $5,600 (Consulting Fee). Source: [CMS Open Payments](https://openpaymentsdata.cms.gov/), general payments only
 ### Affiliations
 - University of Alabama at Birmingham (2016)
+- Foundation for Advancing Science Technology Education and Research (2021)

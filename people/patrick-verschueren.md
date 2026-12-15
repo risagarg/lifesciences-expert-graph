@@ -9,6 +9,9 @@ affiliations:
 - text: University Hospitals KU Leuven
   as_of: '2023'
   source: clinicaltrials
+- text: University Hospitals Leuven/KU Leuven
+  as_of: '2024'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT03649061
@@ -51,3 +54,4 @@ records:
 ### Affiliations
 - UZ Leuven (2018)
 - University Hospitals KU Leuven (2023)
+- University Hospitals Leuven/KU Leuven (2024)

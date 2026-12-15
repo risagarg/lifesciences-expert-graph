@@ -12,6 +12,9 @@ affiliations:
 - text: Head, IBD center, Department of gastroenterology and liver diseases, Tel Aviv Sourasky Medical Center
   as_of: '2016'
   source: clinicaltrials
+- text: Head, IBD Center, Department of Gastroenterology and Liver Diseases Tel Aviv Sourasky Medical Center
+  as_of: '2016'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00731172
@@ -76,3 +79,4 @@ records:
 - Tel-Aviv Sourasky Medical Center (2008)
 - Department of Gastroenterology, Rabin Medical Center, Petah Tikva, Israel. (2026)
 - Head, IBD center, Department of gastroenterology and liver diseases, Tel Aviv Sourasky Medical Center (2016)
+- Head, IBD Center, Department of Gastroenterology and Liver Diseases Tel Aviv Sourasky Medical Center (2016)

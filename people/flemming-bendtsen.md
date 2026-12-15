@@ -6,6 +6,9 @@ affiliations:
 - text: Dept. of Medical Gastroenterology, Hvidovre University Hospital, Denmark
   as_of: '2004'
   source: clinicaltrials
+- text: Hvidovre University Hospital
+  as_of: '2010'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT00268164
@@ -47,3 +50,4 @@ records:
 - ClinicalTrials.gov [NCT04133194](https://clinicaltrials.gov/study/NCT04133194) — PRINCIPAL_INVESTIGATOR · [Ulcerative colitis](../tree/therapeutic-areas/immunology/gastroenterology/ulcerative-colitis.md)
 ### Affiliations
 - Dept. of Medical Gastroenterology, Hvidovre University Hospital, Denmark (2004)
+- Hvidovre University Hospital (2010)

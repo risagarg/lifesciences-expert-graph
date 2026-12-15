@@ -18,7 +18,7 @@ summary: Chronic weight management in adults with obesity, or overweight with a 
 - ← in development for · [Retatrutide](mechanisms/incretin-and-amylin/retatrutide.md)
 - ← indicated for · [Semaglutide](mechanisms/incretin-and-amylin/semaglutide.md)
 - ← indicated for · [Tirzepatide](mechanisms/incretin-and-amylin/tirzepatide.md)
-### Experts on Obesity (52)
+### Experts on Obesity (54)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Samuel Klein](../../../people/samuel-klein.md)** (28 sources · last seen 2025 · auto, not reviewed)
@@ -282,6 +282,18 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01778738 · STUDY_CHAIR
   - ClinicalTrials.gov NCT00779571 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02386917 · PRINCIPAL_INVESTIGATOR
+- **[Bettina Mittendorfer](../../../people/bettina-mittendorfer.md)** (11 sources · last seen 2027 · auto, not reviewed)
+  - ClinicalTrials.gov NCT07581860 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06571487 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01538836 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06286761 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06571500 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02994459 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06571474 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06335771 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT00805207 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07083557 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07979426 · PRINCIPAL_INVESTIGATOR
 - **[Ian A Macdonald](../../../people/ian-a-macdonald.md)** (11 sources · last seen 2018 · auto, not reviewed)
   - ClinicalTrials.gov NCT02412774 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03726762 · PRINCIPAL_INVESTIGATOR
@@ -330,17 +342,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT03669731 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03197857 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05365685 · PRINCIPAL_INVESTIGATOR
-- **[Bettina Mittendorfer](../../../people/bettina-mittendorfer.md)** (10 sources · last seen 2027 · auto, not reviewed)
-  - ClinicalTrials.gov NCT07581860 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT06571487 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT01538836 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT06286761 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT06571500 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT02994459 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT06571474 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT06335771 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT00805207 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT07083557 · PRINCIPAL_INVESTIGATOR
 - **[Filip K Knop](../../../people/filip-k-knop.md)** (10 sources · last seen 2024 · auto, not reviewed)
   - ClinicalTrials.gov NCT04315350 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06254365 · PRINCIPAL_INVESTIGATOR
@@ -352,6 +353,17 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT02360878 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04043585 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT04613700 · PRINCIPAL_INVESTIGATOR
+- **[James Roemmich](../../../people/james-roemmich.md)** (10 sources · last seen 2024 · auto, not reviewed)
+  - ClinicalTrials.gov NCT02744001 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02130960 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04097262 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03296878 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03498781 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02211599 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03710525 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04577547 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01674296 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02152501 · PRINCIPAL_INVESTIGATOR
 - **[Steven R Smith](../../../people/steven-r-smith.md)** (10 sources · last seen 2017 · auto, not reviewed · industry-paid $1,032 (2025))
   - ClinicalTrials.gov NCT00565149 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02211651 · PRINCIPAL_INVESTIGATOR
@@ -439,6 +451,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed obesity:name:kushner|robert f · 9 papers
 - **[Rodolfo Galindo](../../../people/rodolfo-galindo.md)** (1 source · last seen 2025 · industry-paid $37,616 (2025))
   - poster presenter, SURMOUNT-5 post hoc, tirzepatide vs semaglutide in prediabetes · ObesityWeek 2025
+- **[Sue D Pedersen](../../../people/sue-d-pedersen.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed obesity:name:pedersen|sue d · 8 papers
 - **[Theresa Hunter Gibble](../../../people/theresa-hunter-gibble.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed obesity:orcid:0000-0001-8412-9175 · 8 papers
 - **[W Timothy Garvey](../../../people/w-timothy-garvey.md)** (1 source · last seen 2026 · auto, not reviewed)

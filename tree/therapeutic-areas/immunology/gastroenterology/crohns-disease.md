@@ -32,6 +32,14 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT06833021 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT01541579 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT06720961 · PRINCIPAL_INVESTIGATOR
+- **[Arie Levine](../../../../people/arie-levine.md)** (11 sources · last seen 2021 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04186247 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT02269358 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT02930564 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT02231814 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT01802593 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT01596894 · STUDY_CHAIR
+  - ClinicalTrials.gov NCT01728870 · PRINCIPAL_INVESTIGATOR
 - **[Geert R. D'Haens](../../../../people/geert-r-dhaens.md)** (10 sources · last seen 2026)
   - first author, GALAXI 2, GALAXI 3 and GRAVITI, guselkumab in Crohn's through week 96 · ECCO Congress 2026
   - ClinicalTrials.gov NCT01442025 · STUDY_DIRECTOR
@@ -68,14 +76,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT05944068 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02634060 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT05169593 · PRINCIPAL_INVESTIGATOR
-- **[Arie Levine](../../../../people/arie-levine.md)** (7 sources · last seen 2021 · auto, not reviewed)
-  - ClinicalTrials.gov NCT04186247 · STUDY_CHAIR
-  - ClinicalTrials.gov NCT02269358 · STUDY_CHAIR
-  - ClinicalTrials.gov NCT02930564 · STUDY_CHAIR
-  - ClinicalTrials.gov NCT02231814 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT01802593 · STUDY_CHAIR
-  - ClinicalTrials.gov NCT01596894 · STUDY_CHAIR
-  - ClinicalTrials.gov NCT01728870 · PRINCIPAL_INVESTIGATOR
 - **[Iris Dotan](../../../../people/iris-dotan.md)** (7 sources · last seen 2026 · auto, not reviewed)
   - ClinicalTrials.gov NCT00731172 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00417690 · PRINCIPAL_INVESTIGATOR
@@ -204,6 +204,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
 - **[Remo Panaccione](../../../../people/remo-panaccione.md)** (3 sources · last seen 2026)
   - first author, GALAXI 2 & 3 long-term extension, guselkumab dose adjustment in Crohn's · ECCO Congress 2026
   - PubMed crohns-disease:name:panaccione|remo · 36 papers
+- **[Ailsa Hart](../../../../people/ailsa-hart.md)** (2 sources · last seen 2027)
+  - first author, GRAVITI, subcutaneous guselkumab through week 48 · Digestive Disease Week (DDW) 2025
+  - first author, GRAVITI, guselkumab induction by baseline demographics · Digestive Disease Week (DDW) 2025
+  - PubMed crohns-disease:name:hart|ailsa · 27 papers
 - **[Elisabeth de Greef](../../../../people/elisabeth-de-greef.md)** (2 sources · last seen 2026)
   - first author, UNITI Jr, ustekinumab in pediatric Crohn's · Digestive Disease Week (DDW) 2025
   - first author, UNITI Jr endoscopic and histologic results, ustekinumab in pediatric Crohn's · ECCO Congress 2026
@@ -211,13 +215,12 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed crohns-disease:name:armuzzi|alessandro · 29 papers
 - **[Edouard Louis](../../../../people/edouard-louis.md)** (2 sources · last seen 2026)
   - PubMed crohns-disease:name:louis|edouard · 31 papers
+- **[Jean-Frederic Colombel](../../../../people/jean-frederic-colombel.md)** (2 sources · last seen 2026 · auto, not reviewed · industry-paid $103,239 (2025))
+  - PubMed crohns-disease:name:colombel|jean-frederic · 30 papers
 - **[Johan Burisch](../../../../people/johan-burisch.md)** (2 sources · last seen 2026 · auto, not reviewed)
   - PubMed crohns-disease:orcid:0000-0002-3312-5139 · 31 papers
 - **[Stefan Schreiber](../../../../people/stefan-schreiber.md)** (2 sources · last seen 2026)
   - first author, GRAVITI and GALAXI 2/3, machine learning response patterns to guselkumab in Crohn's · ECCO Congress 2026
-- **[Ailsa Hart](../../../../people/ailsa-hart.md)** (1 source · last seen 2025)
-  - first author, GRAVITI, subcutaneous guselkumab through week 48 · Digestive Disease Week (DDW) 2025
-  - first author, GRAVITI, guselkumab induction by baseline demographics · Digestive Disease Week (DDW) 2025
 - **[Anita Afzali](../../../../people/anita-afzali.md)** (1 source · last seen 2025 · industry-paid $66,646 (2025))
   - first author, GALAXI 2 & 3, early-disease efficacy of guselkumab · Digestive Disease Week (DDW) 2025
   - first author, GALAXI and GRAVITI, symptoms and quality of life with guselkumab · Digestive Disease Week (DDW) 2025
@@ -234,8 +237,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - presenter, EASE-CD, a new endoscopic activity score for Crohn's · Digestive Disease Week (DDW) 2025
 - **[Florian Rieder](../../../../people/florian-rieder.md)** (1 source · last seen 2026 · auto, not reviewed)
   - PubMed crohns-disease:name:rieder|florian · 27 papers
-- **[Jean-Frederic Colombel](../../../../people/jean-frederic-colombel.md)** (1 source · last seen 2026 · auto, not reviewed · industry-paid $103,239 (2025))
-  - PubMed crohns-disease:name:colombel|jean-frederic · 30 papers
 - **[Julián Panés](../../../../people/julian-panes.md)** (1 source · last seen 2025)
   - first author, GALAXI 2/3, guselkumab steroid-sparing through week 48 · Digestive Disease Week (DDW) 2025
 - **[Mariangela Allocca](../../../../people/mariangela-allocca.md)** (1 source · last seen 2026 · auto, not reviewed)

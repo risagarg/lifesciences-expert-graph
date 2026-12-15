@@ -37,7 +37,7 @@ summary: The most common form of psoriasis. All the approved drugs in the tree a
 - ← indicated for · [Deucravacitinib](../../mechanisms/tyk2-inhibitors/deucravacitinib.md)
 - ← in development for · [Envudeucitinib](../../mechanisms/tyk2-inhibitors/envudeucitinib.md)
 - ← in development for · [Zasocitinib](../../mechanisms/tyk2-inhibitors/zasocitinib.md)
-### Experts on Plaque psoriasis (127)
+### Experts on Plaque psoriasis (128)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -105,6 +105,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01607853 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01297166 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01837576 · PRINCIPAL_INVESTIGATOR
+- **[Xinghua Gao](../../../../../people/xinghua-gao.md)** (6 sources · last seen 2024 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04612699 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06077331 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05863273 · STUDY_DIRECTOR
 - **[Lihi Eder](../../../../../people/lihi-eder.md)** (6 sources · last seen 2026 · auto, not reviewed)
   - PubMed plaque-psoriasis:orcid:0000-0002-1473-1715 · 22 papers
 - **[Philip Mease](../../../../../people/philip-mease.md)** (6 sources · last seen 2026 · industry-paid $297,224 (2025))
@@ -171,6 +175,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - guideline co-author, author 14 · AAD-NPF psoriasis guidelines - biologics (2019)
   - guideline co-author, author 9 · AAD-NPF psoriasis guidelines - systemic nonbiologic therapies (2020)
   - PubMed plaque-psoriasis:name:gottlieb|alice b · 23 papers
+- **[Chuanjian Lu](../../../../../people/chuanjian-lu.md)** (3 sources · last seen 2026 · auto, not reviewed)
+  - PubMed plaque-psoriasis:name:lu|chuanjian · 26 papers
+  - ClinicalTrials.gov NCT04414605 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT02153840 · PRINCIPAL_INVESTIGATOR
 - **[Craig L. Leonardi](../../../../../people/craig-l-leonardi.md)** (3 sources · last seen 2020)
   - guideline co-author, author 20 · AAD-NPF psoriasis guidelines - biologics (2019)
   - guideline co-author, author 17 · AAD-NPF psoriasis guidelines - systemic nonbiologic therapies (2020)
@@ -215,10 +223,6 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT00990561 · STUDY_DIRECTOR
   - ClinicalTrials.gov NCT02294981 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT01012713 · STUDY_DIRECTOR
-- **[Xinghua Gao](../../../../../people/xinghua-gao.md)** (3 sources · last seen 2023 · auto, not reviewed)
-  - ClinicalTrials.gov NCT04612699 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT06077331 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT05863273 · STUDY_DIRECTOR
 - **[Francisco A Kerdel](../../../../../people/francisco-a-kerdel.md)** (3 sources · last seen 2013 · auto, not reviewed · industry-paid $336,884 (2025))
   - Medicare Part D 2013:1144258724:plaque-psoriasis · 386 claims
 - **[Vinod Chandran](../../../../../people/vinod-chandran.md)** (3 sources · last seen 2026 · auto, not reviewed)
@@ -331,8 +335,8 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - Medicare Part D 2013:1417944786:plaque-psoriasis · 186 claims
 - **[C.M. DeKlotz](../../../../../people/c-m-deklotz.md)** (1 source · last seen 2025 · name unconfirmed)
   - trial publication author, author 14 · ICONIC-LEAD (icotrokinra, phase 3)
-- **[Chuanjian Lu](../../../../../people/chuanjian-lu.md)** (1 source · last seen 2026 · auto, not reviewed)
-  - PubMed plaque-psoriasis:name:lu|chuanjian · 26 papers
+- **[Christopher E M Griffiths](../../../../../people/christopher-e-m-griffiths.md)** (1 source · last seen 2026 · auto, not reviewed)
+  - PubMed plaque-psoriasis:name:griffiths|christopher e m · 22 papers
 - **[D.P. Toth](../../../../../people/d-p-toth.md)** (1 source · last seen 2025 · name unconfirmed)
   - trial publication author, author 9 · ICONIC-LEAD (icotrokinra, phase 3)
 - **[Daniel A. Ollendorf](../../../../../people/daniel-a-ollendorf.md)** (1 source · last seen 2018)

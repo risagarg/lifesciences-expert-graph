@@ -13,7 +13,7 @@ summary: Not built out yet.
 - ← covers · [Fall Clinical Dermatology Conference 2025](../../../evidence/conferences/fall-clinical-dermatology-2025.md)
 - ← covers · [Maui Derm Hawaii 2026](../../../evidence/conferences/maui-derm-2026.md)
 - ← covers · [Winter Clinical Dermatology Conference Hawaii 2026](../../../evidence/conferences/winter-clinical-hawaii-2026.md)
-### Experts on Atopic dermatitis (65)
+### Experts on Atopic dermatitis (68)
 Ranked by number of independent sources. Under each name is why they are listed here.
 
 - **[Robert Bissonnette](../../../../people/r-bissonnette.md)** (26 sources · last seen 2025)
@@ -101,6 +101,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - PubMed atopic-dermatitis:name:weidinger|stephan · 34 papers
 - **[April W. Armstrong](../../../../people/april-w-armstrong.md)** (7 sources · last seen 2026 · industry-paid $520,639 (2025))
   - panelist, top advances of 2025: AD, HS, psoriasis, CSU · Fall Clinical Dermatology Conference 2025
+- **[Xinghua Gao](../../../../people/xinghua-gao.md)** (6 sources · last seen 2024 · auto, not reviewed)
+  - ClinicalTrials.gov NCT06058000 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05641558 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06587685 · STUDY_CHAIR
 - **[Emma Guttman](../../../../people/emma-guttman.md)** (5 sources · last seen 2026 · auto, not reviewed · industry-paid $188,459 (2025))
   - ClinicalTrials.gov NCT02594098 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04605094 · PRINCIPAL_INVESTIGATOR
@@ -152,6 +156,11 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT01996150 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT02115399 · STUDY_CHAIR
   - ClinicalTrials.gov NCT01494142 · STUDY_CHAIR
+- **[Michael J Cork](../../../../people/michael-j-cork.md)** (4 sources · last seen 2026 · auto, not reviewed)
+  - ClinicalTrials.gov NCT04295824 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04194814 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT06954272 · PRINCIPAL_INVESTIGATOR
+  - PubMed atopic-dermatitis:name:cork|michael j · 28 papers
 - **[Kenneth B. Gordon](../../../../people/kenneth-b-gordon.md)** (4 sources · last seen 2026 · industry-paid $84,072 (2025))
   - presenter, IEC-IPC symposium: eczematous reactions to psoriasis treatments, clinical approach · AAD Annual Meeting 2026
 - **[Gerhard Jahreis](../../../../people/gerhard-jahreis.md)** (3 sources · last seen 2011 · auto, not reviewed)
@@ -194,10 +203,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT02691507 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03673059 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT03719742 · PRINCIPAL_INVESTIGATOR
-- **[Michael J Cork](../../../../people/michael-j-cork.md)** (3 sources · last seen 2024 · auto, not reviewed)
-  - ClinicalTrials.gov NCT04295824 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT04194814 · PRINCIPAL_INVESTIGATOR
-  - ClinicalTrials.gov NCT06954272 · PRINCIPAL_INVESTIGATOR
+- **[Raja K Sivamani](../../../../people/raja-k-sivamani.md)** (3 sources · last seen 2026 · auto, not reviewed · industry-paid $663,154 (2025))
+  - ClinicalTrials.gov NCT02594969 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT03112876 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT07560618 · PRINCIPAL_INVESTIGATOR
 - **[Sanguk Son](../../../../people/sanguk-son.md)** (3 sources · last seen 2021 · auto, not reviewed)
   - ClinicalTrials.gov NCT07582237 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT04137562 · PRINCIPAL_INVESTIGATOR
@@ -210,6 +219,10 @@ Ranked by number of independent sources. Under each name is why they are listed 
   - ClinicalTrials.gov NCT00693693 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00654355 · PRINCIPAL_INVESTIGATOR
   - ClinicalTrials.gov NCT00690833 · PRINCIPAL_INVESTIGATOR
+- **[Zoe Diana Draelos](../../../../people/zoe-diana-draelos.md)** (3 sources · last seen 2022 · auto, not reviewed · industry-paid $10,113 (2025))
+  - ClinicalTrials.gov NCT05094700 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT04740892 · PRINCIPAL_INVESTIGATOR
+  - ClinicalTrials.gov NCT05226143 · PRINCIPAL_INVESTIGATOR
 - **[Emma Guttman-Yassky](../../../../people/emma-guttman-yassky.md)** (2 sources · last seen 2026 · auto, not reviewed)
   - PubMed atopic-dermatitis:name:guttman-yassky|emma · 65 papers
   - PubMed atopic-dermatitis:orcid:0000-0002-9363-324X · 33 papers

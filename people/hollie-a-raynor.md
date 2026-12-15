@@ -9,6 +9,9 @@ affiliations:
 - text: University of Tennessee, Knoxville
   as_of: '2009'
   source: clinicaltrials
+- text: The Miriam Hospital
+  as_of: '2004'
+  source: clinicaltrials
 records:
 - source: clinicaltrials
   id: NCT01096719
@@ -121,3 +124,4 @@ records:
 ### Affiliations
 - University of Tennessee (2010)
 - University of Tennessee, Knoxville (2009)
+- The Miriam Hospital (2004)
